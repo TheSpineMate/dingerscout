@@ -1,0 +1,67 @@
+{
+  "siteName": "DingerScout",
+  "tagline": "Real Bat & Fielding Glove Prices Across Trusted Baseball & Softball Shops",
+  "siteUrl": "https://dingerscout.com",
+  "launchMonthYear": "December 2026",
+  "year": 2026,
+  "defaultCurrency": "USD",
+  "visitorCurrencies": ["USD", "CAD", "EUR", "GBP", "AUD"],
+  "historyFloorDate": "2026-12-14",
+  "historyMaxInactiveDays": 120,
+  "minDaysFor30dLow": 7,
+  "collectionMinTotal": 6,
+  "collectionMinCompared": 3,
+  "brandMinTotal": 6,
+  "brandMinCompared": 3,
+  "indexNowKey": "6a8f1d42e9c30b75a2d18e64f390cb7a",
+  "contactEmail": "sunspineia@gmail.com",
+  "impactVerification": "",
+  "cfAnalyticsToken": "",
+  "categories": [
+    {
+      "id": "bbcor-bats",
+      "name": "BBCOR Baseball Bats",
+      "shortName": "BBCOR (-3)",
+      "shortTag": "High School & College (-3)",
+      "minPriceUsd": 65,
+      "description": "Certified BBCOR (-3) composite, hybrid, and one-piece alloy baseball bats compared by exact length and weight across diamond shops.",
+      "heroNote": "Compare high school and college BBCOR (-3) bats from DeMarini The Goods and Voodoo One, Louisville Slugger Atlas, Select PWR, and Kryo, Easton Hype Comp and Encore, Marucci CATX2 and Reckless, Victus Vandal and Vibe, Rawlings Icon and Clout AI, and Warstic Bonesaber."
+    },
+    {
+      "id": "usssa-bats",
+      "name": "USSSA Baseball Bats",
+      "shortName": "USSSA",
+      "shortTag": "Travel Ball (-5, -8, -10)",
+      "minPriceUsd": 55,
+      "description": "USSSA 1.15 BPF travel-ball baseball bats in -5, -8, and -10 drops tracked by exact inch length and ounce weight.",
+      "heroNote": "Compare hot travel-ball barrels including Easton Hype Fire and The Dub, Rawlings Icon and Clout AI, Louisville Slugger Supra, Meta, and Atlas, Marucci CATX2 Connect, DeMarini Zoa and The Goods, Combat Spec-C1, and Victus Vibe."
+    },
+    {
+      "id": "usa-bats",
+      "name": "USA & Wood Baseball Bats",
+      "shortName": "USA & Wood",
+      "shortTag": "Little League & Pro Wood",
+      "minPriceUsd": 45,
+      "description": "USA Baseball stamped youth bats alongside pro-grade maple, birch, ash, and wood-composite bats compared by length and turn model.",
+      "heroNote": "Little League approved USA bats (-5, -8, -10, -11) from Easton ADV 360 and Hype, Rawlings Icon, Marucci CATX2, Louisville Slugger Select, and Warstic Bonesaber, plus pro-grade maple and birch turns (271, 243, 110, I13) from Victus, Marucci, Sam Bat, B45, Old Hickory, Chandler, Tucci, and Dove Tail."
+    },
+    {
+      "id": "fastpitch-bats",
+      "name": "Fastpitch Softball Bats",
+      "shortName": "Fastpitch",
+      "shortTag": "Drop -8 to -11 Softball",
+      "minPriceUsd": 55,
+      "description": "USA/ASA and USSSA certified fastpitch softball bats in -8, -9, -10, and -11 drops tracked by exact length and drop weight.",
+      "heroNote": "Compare elite double-barrel and two-piece composite fastpitch bats including Easton Ghost Unlimited, Ghost Advanced, and Ghost Double Barrel, Louisville Slugger Kryo, LXT, and Meta, DeMarini Prism+, CF, and Whisper, Rawlings Mantra+, Marucci Echo DMND and Asura, and Mizuno CRBN1."
+    },
+    {
+      "id": "fielding-gloves",
+      "name": "Baseball & Softball Gloves",
+      "shortName": "Gloves",
+      "shortTag": "Infield, Outfield & Mitts",
+      "minPriceUsd": 42,
+      "description": "Leather infield, outfield, pitcher, catcher, and first-base gloves and mitts compared by throwing hand (RHT/LHT) and pattern size.",
+      "heroNote": "Compare Wilson A2000 and A2K, Rawlings Heart of the Hide, Pro Preferred, REV1X, R9, and Liberty Advanced, Mizuno Pro and MVP Prime, Marucci Capitol and Cypress, All-Star Pro-Elite catcher's mitts, 44 Pro, Emery, Akadema, and Bradley youth leather gloves."
+    }
+  ]
+}

@@ -1,0 +1,1308 @@
+[
+  {
+    "id": "smashitsports",
+    "name": "Smash It Sports",
+    "domain": "smashitsports.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "retailer",
+    "merchantGroup": "smashit-anarchy-group",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "headbangersports",
+    "name": "Headbanger Sports",
+    "domain": "headbangersports.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "cheapbats",
+    "name": "CheapBats",
+    "domain": "cheapbats.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "diamondsportgear",
+    "name": "Diamond Sport Gear",
+    "domain": "diamondsportgear.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "demo"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "baseballbargains",
+    "name": "Baseball Bargains",
+    "domain": "baseballbargains.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "directsports",
+    "name": "Direct Sports",
+    "domain": "directsports.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "spcsports",
+    "name": "SPC Sports",
+    "domain": "spcsports.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "baseballexpress",
+    "name": "Baseball Express",
+    "domain": "baseballexpress.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "retailer",
+    "merchantGroup": "teamexpress-group",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "softballcom",
+    "name": "Softball.com",
+    "domain": "softball.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "retailer",
+    "merchantGroup": "teamexpress-group",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "svsports",
+    "name": "SV Sports",
+    "domain": "svsports.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "batflip",
+    "name": "Bat Flip",
+    "domain": "batflip.co",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "27baseball",
+    "name": "27 Baseball",
+    "domain": "27baseball.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "hitafterhit",
+    "name": "Hit After Hit",
+    "domain": "hitafterhitonline.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "dropzonesportsgear",
+    "name": "Drop Zone Sports Gear",
+    "domain": "dropzonesportsgear.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "buyfastpitchgloves",
+    "name": "Buy Fastpitch Gloves",
+    "domain": "buyfastpitchgloves.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "charlierosebaseball",
+    "name": "Charlie Rose Baseball",
+    "domain": "charlierosebaseball.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "warstic",
+    "name": "Warstic Official",
+    "domain": "warstic.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "open-box"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "demarini",
+    "name": "DeMarini Official",
+    "domain": "demarini.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "merchantGroup": "amer-sports-official",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "slugger",
+    "name": "Louisville Slugger Official",
+    "domain": "slugger.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "merchantGroup": "amer-sports-official",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "wilson",
+    "name": "Wilson Official USA",
+    "domain": "wilson.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "merchantGroup": "amer-sports-official",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "gift-card"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "44pro",
+    "name": "44 Pro Official",
+    "domain": "44pro.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "axebat",
+    "name": "Axe Bat Official",
+    "domain": "axebat.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "stingersports",
+    "name": "Stinger Sports Official",
+    "domain": "stingersports.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "customizer"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "soldiersports",
+    "name": "Soldier Sports Official",
+    "domain": "soldiersports.us",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "akadema",
+    "name": "Akadema Official",
+    "domain": "akademapro.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "allstar",
+    "name": "All-Star Sports Official",
+    "domain": "all-starsports.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "oldhickory",
+    "name": "Old Hickory Bat Co.",
+    "domain": "oldhickorybats.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "trinitybatco",
+    "name": "Trinity Bat Co.",
+    "domain": "trinitybatco.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "chandlerbats",
+    "name": "Chandler Bats Official",
+    "domain": "chandlerbats.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "tuccilimited",
+    "name": "Tucci Official",
+    "domain": "tuccilimited.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "birdmanbats",
+    "name": "Birdman Bats Official",
+    "domain": "birdmanbats.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "andersonbat",
+    "name": "Anderson Bat Official",
+    "domain": "andersonbat.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "jaxathletics",
+    "name": "JAX Athletics Official",
+    "domain": "jaxathletics.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "bradleybaseball",
+    "name": "Bradley Baseball Gloves",
+    "domain": "bradleybaseballgloves.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "roningloves",
+    "name": "Ronin Gloves Official",
+    "domain": "roningloves.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "emeryglove",
+    "name": "Emery Glove Co.",
+    "domain": "emerygloveco.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "glove-prep"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "dovetailbat",
+    "name": "Dove Tail Bats",
+    "domain": "dovetailbat.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "phoenixbats",
+    "name": "Phoenix Bats",
+    "domain": "phoenixbats.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "anarchybats",
+    "name": "Anarchy Bats Official",
+    "domain": "anarchybats.com",
+    "country": "US",
+    "currency": "USD",
+    "zone": "us",
+    "type": "brand",
+    "merchantGroup": "smashit-anarchy-group",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "homerunsports",
+    "name": "Home Run Sports",
+    "domain": "homerunsports.com",
+    "country": "CA",
+    "currency": "CAD",
+    "zone": "ca",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "sourceforsports-ca",
+    "name": "Source for Sports",
+    "domain": "sourceforsports.ca",
+    "country": "CA",
+    "currency": "CAD",
+    "zone": "ca",
+    "type": "retailer",
+    "merchantGroup": "sourceforsports-group",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "sportsexcellence-ca",
+    "name": "Sports Excellence",
+    "domain": "sportsexcellence.com",
+    "country": "CA",
+    "currency": "CAD",
+    "zone": "ca",
+    "type": "retailer",
+    "merchantGroup": "sportsexcellence-group",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "unitedsport-ca",
+    "name": "United Sport & Cycle",
+    "domain": "unitedsport.ca",
+    "country": "CA",
+    "currency": "CAD",
+    "zone": "ca",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "evolutionsports-ca",
+    "name": "Evolution Sports Excellence",
+    "domain": "evolutionsportsexcellence.com",
+    "country": "CA",
+    "currency": "CAD",
+    "zone": "ca",
+    "type": "retailer",
+    "merchantGroup": "sportsexcellence-group",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "lesandlot",
+    "name": "Le Sandlot",
+    "domain": "lesandlot.com",
+    "country": "CA",
+    "currency": "CAD",
+    "zone": "ca",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "mvpathleticsupplies",
+    "name": "MVP Athletic Supplies",
+    "domain": "mvpathleticsupplies.com",
+    "country": "CA",
+    "currency": "CAD",
+    "zone": "ca",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "bullpensports-ca",
+    "name": "Bullpen Sports",
+    "domain": "bullpensports.ca",
+    "country": "CA",
+    "currency": "CAD",
+    "zone": "ca",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "baselinesports-ca",
+    "name": "Baseline Sports",
+    "domain": "baselinesports.ca",
+    "country": "CA",
+    "currency": "CAD",
+    "zone": "ca",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "sportszonecanada",
+    "name": "SportsZone Canada",
+    "domain": "sportszonecanada.com",
+    "country": "CA",
+    "currency": "CAD",
+    "zone": "ca",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "centretownsports",
+    "name": "Centretown Sports",
+    "domain": "centretownsports.com",
+    "country": "CA",
+    "currency": "CAD",
+    "zone": "ca",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "bigleaguesports-ca",
+    "name": "Big League Sports Excellence",
+    "domain": "bigleaguesportsexcellence.ca",
+    "country": "CA",
+    "currency": "CAD",
+    "zone": "ca",
+    "type": "retailer",
+    "merchantGroup": "sportsexcellence-group",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "cyclonetaylor-ca",
+    "name": "Cyclone Taylor Sports",
+    "domain": "cyclonetaylor.com",
+    "country": "CA",
+    "currency": "CAD",
+    "zone": "ca",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "gametimesports-ca",
+    "name": "Game Time Sports",
+    "domain": "gametimesports.ca",
+    "country": "CA",
+    "currency": "CAD",
+    "zone": "ca",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "timeoutsports-ca",
+    "name": "Time Out Source for Sports",
+    "domain": "timeoutsports.ca",
+    "country": "CA",
+    "currency": "CAD",
+    "zone": "ca",
+    "type": "retailer",
+    "merchantGroup": "sourceforsports-group",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "skatersedge-ca",
+    "name": "Skater's Edge Source for Sports",
+    "domain": "skatersedgecanada.com",
+    "country": "CA",
+    "currency": "CAD",
+    "zone": "ca",
+    "type": "retailer",
+    "merchantGroup": "sourceforsports-group",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "liquidasport-ca",
+    "name": "Liquida Sport",
+    "domain": "liquidasport.com",
+    "country": "CA",
+    "currency": "CAD",
+    "zone": "ca",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "b45baseball-ca",
+    "name": "B45 Baseball Official",
+    "domain": "b45baseball.com",
+    "country": "CA",
+    "currency": "USD",
+    "zone": "ca",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "skinny-bat"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "sambat",
+    "name": "Sam Bat Official",
+    "domain": "sambat.com",
+    "country": "CA",
+    "currency": "CAD",
+    "zone": "ca",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "kr3bats",
+    "name": "KR3 Bats Official",
+    "domain": "kr3bats.com",
+    "country": "CA",
+    "currency": "CAD",
+    "zone": "ca",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "rivalbaseball-ca",
+    "name": "Rival Baseball Official",
+    "domain": "rivalbaseball.ca",
+    "country": "CA",
+    "currency": "CAD",
+    "zone": "ca",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "baseballandsoftball-uk",
+    "name": "The Baseball & Softball Shop UK",
+    "domain": "baseballandsoftball.co.uk",
+    "country": "GB",
+    "currency": "GBP",
+    "zone": "uk",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "barnett-uk",
+    "name": "Barnett Sports UK",
+    "domain": "barnettsports.co.uk",
+    "country": "GB",
+    "currency": "GBP",
+    "zone": "uk",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "coachcarters-uk",
+    "name": "Coach Carter's Sports UK",
+    "domain": "coachcarterssports.co.uk",
+    "country": "GB",
+    "currency": "GBP",
+    "zone": "uk",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "harrissports-uk",
+    "name": "Harris Sports UK",
+    "domain": "harrissports.co.uk",
+    "country": "GB",
+    "currency": "GBP",
+    "zone": "uk",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "batkingeurope",
+    "name": "Bat King Europe",
+    "domain": "batkingeurope.com",
+    "country": "DE",
+    "currency": "EUR",
+    "zone": "eu",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "thebaseballshop-de",
+    "name": "The Baseball Shop Berlin",
+    "domain": "the-baseball-shop.com",
+    "country": "DE",
+    "currency": "EUR",
+    "zone": "eu",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "hothittersports-eu",
+    "name": "Hot Hitter Sports",
+    "domain": "hothittersports.eu",
+    "country": "DE",
+    "currency": "EUR",
+    "zone": "eu",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product",
+      "souvenir",
+      "custom"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "topbeisbol-es",
+    "name": "Top Beisbol",
+    "domain": "topbeisbol.com",
+    "country": "ES",
+    "currency": "EUR",
+    "zone": "eu",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "tinino-es",
+    "name": "Tinino Baseball",
+    "domain": "tinino.es",
+    "country": "ES",
+    "currency": "EUR",
+    "zone": "eu",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "gimmelsports",
+    "name": "Gimmel Sports",
+    "domain": "gimmelsports.com",
+    "country": "DE",
+    "currency": "EUR",
+    "zone": "eu",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": false
+  },
+  {
+    "id": "ausport-au",
+    "name": "Ausport SuperStore",
+    "domain": "ausport.com.au",
+    "country": "AU",
+    "currency": "AUD",
+    "zone": "au",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "strikezonesports-au",
+    "name": "StrikeZone Sports",
+    "domain": "strikezonesports.com.au",
+    "country": "AU",
+    "currency": "AUD",
+    "zone": "au",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "k2baseball-au",
+    "name": "K2 Baseball & Softball",
+    "domain": "k2baseball.com",
+    "country": "AU",
+    "currency": "AUD",
+    "zone": "au",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "diamondone-au",
+    "name": "Diamond One",
+    "domain": "diamondone.com.au",
+    "country": "AU",
+    "currency": "AUD",
+    "zone": "au",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "base2base-au",
+    "name": "Base 2 Base Sports",
+    "domain": "base2base.com.au",
+    "country": "AU",
+    "currency": "AUD",
+    "zone": "au",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "easton-au",
+    "name": "Easton Australia Official",
+    "domain": "easton-australia.com",
+    "country": "AU",
+    "currency": "AUD",
+    "zone": "au",
+    "type": "brand",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "batcavesports-au",
+    "name": "BatCave Sports",
+    "domain": "batcavesports.com.au",
+    "country": "AU",
+    "currency": "AUD",
+    "zone": "au",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "cmdsports-au",
+    "name": "CMD Sports",
+    "domain": "cmdsports.com.au",
+    "country": "AU",
+    "currency": "AUD",
+    "zone": "au",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "dugout-nz",
+    "name": "The Dugout NZ",
+    "domain": "dugout.co.nz",
+    "country": "NZ",
+    "currency": "NZD",
+    "zone": "au",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "softballsuperstore-nz",
+    "name": "Softball Superstore NZ",
+    "domain": "softballsuperstore.co.nz",
+    "country": "NZ",
+    "currency": "NZD",
+    "zone": "au",
+    "type": "retailer",
+    "skipHandles": [
+      "^copy-of-",
+      "-copy$",
+      "draft",
+      "test-product"
+    ],
+    "enabled": true
+  }
+]
