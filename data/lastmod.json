@@ -47,10 +47,6 @@
     "hash": "4f02a940cb404dbe4918",
     "date": "2026-12-18"
   },
-  "/bbcor-bats/under-350/": {
-    "hash": "165f311c720b936269a2",
-    "date": "2026-12-18"
-  },
   "/usssa-bats/drop-5/": {
     "hash": "53e836d26f514e33c41b",
     "date": "2026-12-18"
@@ -85,10 +81,6 @@
   },
   "/usssa-bats/under-250/": {
     "hash": "47b5036a2140e00a2b03",
-    "date": "2026-12-18"
-  },
-  "/usssa-bats/under-350/": {
-    "hash": "9c5614314cc4b3968242",
     "date": "2026-12-18"
   },
   "/usa-bats/wood-bats/": {
@@ -135,10 +127,6 @@
     "hash": "b94d5702bc431fc69ec1",
     "date": "2026-12-18"
   },
-  "/usa-bats/under-250/": {
-    "hash": "b7a095b099df31014904",
-    "date": "2026-12-18"
-  },
   "/fastpitch-bats/drop-10/": {
     "hash": "1a09dbea7c57e7290ba0",
     "date": "2026-12-18"
@@ -181,10 +169,6 @@
   },
   "/fastpitch-bats/under-350/": {
     "hash": "e63f2d9fc305e382f215",
-    "date": "2026-12-18"
-  },
-  "/fielding-gloves/right-hand-throw/": {
-    "hash": "c7c2f9fc7c56918bbed2",
     "date": "2026-12-18"
   },
   "/fielding-gloves/left-hand-throw/": {
@@ -237,10 +221,6 @@
   },
   "/fielding-gloves/under-250/": {
     "hash": "5a0ae9060343d568ec2d",
-    "date": "2026-12-18"
-  },
-  "/fielding-gloves/under-350/": {
-    "hash": "569a826f8962774dadfa",
     "date": "2026-12-18"
   },
   "/bbcor-bats/rawlings/": {
