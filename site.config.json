@@ -6,7 +6,7 @@
   "year": 2026,
   "defaultCurrency": "USD",
   "visitorCurrencies": ["USD", "CAD", "EUR", "GBP", "AUD"],
-  "historyFloorDate": "2026-12-14",
+  "historyFloorDate": "2026-12-18",
   "historyMaxInactiveDays": 120,
   "minDaysFor30dLow": 7,
   "collectionMinTotal": 6,
@@ -16,7 +16,7 @@
   "indexNowKey": "6a8f1d42e9c30b75a2d18e64f390cb7a",
   "contactEmail": "sunspineia@gmail.com",
   "impactVerification": "",
-  "cfAnalyticsToken": "",
+  "cfAnalyticsToken": "76e30bb530a7463c93ea7fcd10e01555",
   "categories": [
     {
       "id": "bbcor-bats",
