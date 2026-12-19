@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T10:19:55.150Z",
-  "totalComparedModels": 1996,
+  "generatedAt": "2026-12-19T16:51:32.236Z",
+  "totalComparedModels": 1995,
   "stores": [
     {
       "storeId": "sourceforsports-ca",
@@ -87,8 +87,8 @@
       "type": "retailer",
       "merchantGroup": "cheapbats",
       "totalGear": 1760,
-      "inStockGear": 1159,
-      "participatesInComparisons": 343,
+      "inStockGear": 1158,
+      "participatesInComparisons": 342,
       "uniqueComparisonsEnabled": 126,
       "bestPriceCount": 112
     },
@@ -101,8 +101,8 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "directsports",
-      "totalGear": 798,
-      "inStockGear": 778,
+      "totalGear": 796,
+      "inStockGear": 777,
       "participatesInComparisons": 387,
       "uniqueComparisonsEnabled": 104,
       "bestPriceCount": 105
@@ -161,10 +161,10 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "diamondsportgear",
-      "totalGear": 924,
-      "inStockGear": 839,
-      "participatesInComparisons": 383,
-      "uniqueComparisonsEnabled": 120,
+      "totalGear": 923,
+      "inStockGear": 838,
+      "participatesInComparisons": 382,
+      "uniqueComparisonsEnabled": 119,
       "bestPriceCount": 75
     },
     {
@@ -208,9 +208,9 @@
       "merchantGroup": "lesandlot",
       "totalGear": 363,
       "inStockGear": 363,
-      "participatesInComparisons": 132,
-      "uniqueComparisonsEnabled": 45,
-      "bestPriceCount": 52
+      "participatesInComparisons": 131,
+      "uniqueComparisonsEnabled": 44,
+      "bestPriceCount": 51
     },
     {
       "storeId": "baseballexpress",
@@ -251,8 +251,8 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "27baseball",
-      "totalGear": 299,
-      "inStockGear": 299,
+      "totalGear": 298,
+      "inStockGear": 298,
       "participatesInComparisons": 115,
       "uniqueComparisonsEnabled": 59,
       "bestPriceCount": 39
@@ -296,10 +296,10 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "hitafterhit",
-      "totalGear": 1190,
-      "inStockGear": 1011,
+      "totalGear": 1193,
+      "inStockGear": 1014,
       "participatesInComparisons": 349,
-      "uniqueComparisonsEnabled": 108,
+      "uniqueComparisonsEnabled": 107,
       "bestPriceCount": 32
     },
     {
@@ -327,7 +327,7 @@
       "type": "retailer",
       "merchantGroup": "ausport-au",
       "totalGear": 781,
-      "inStockGear": 294,
+      "inStockGear": 293,
       "participatesInComparisons": 116,
       "uniqueComparisonsEnabled": 46,
       "bestPriceCount": 29
@@ -374,7 +374,7 @@
       "totalGear": 119,
       "inStockGear": 107,
       "participatesInComparisons": 67,
-      "uniqueComparisonsEnabled": 17,
+      "uniqueComparisonsEnabled": 16,
       "bestPriceCount": 19
     },
     {
@@ -417,8 +417,8 @@
       "type": "brand",
       "merchantGroup": "amer-sports-official",
       "totalGear": 236,
-      "inStockGear": 128,
-      "participatesInComparisons": 81,
+      "inStockGear": 134,
+      "participatesInComparisons": 86,
       "uniqueComparisonsEnabled": 19,
       "bestPriceCount": 10
     },
@@ -522,7 +522,7 @@
       "type": "retailer",
       "merchantGroup": "thebaseballshop-de",
       "totalGear": 25,
-      "inStockGear": 23,
+      "inStockGear": 22,
       "participatesInComparisons": 7,
       "uniqueComparisonsEnabled": 4,
       "bestPriceCount": 3
