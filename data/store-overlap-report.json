@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T04:51:10.737Z",
+  "generatedAt": "2026-12-19T10:19:55.150Z",
   "totalComparedModels": 1996,
   "stores": [
     {
@@ -87,7 +87,7 @@
       "type": "retailer",
       "merchantGroup": "cheapbats",
       "totalGear": 1760,
-      "inStockGear": 1160,
+      "inStockGear": 1159,
       "participatesInComparisons": 343,
       "uniqueComparisonsEnabled": 126,
       "bestPriceCount": 112
@@ -417,8 +417,8 @@
       "type": "brand",
       "merchantGroup": "amer-sports-official",
       "totalGear": 236,
-      "inStockGear": 129,
-      "participatesInComparisons": 82,
+      "inStockGear": 128,
+      "participatesInComparisons": 81,
       "uniqueComparisonsEnabled": 19,
       "bestPriceCount": 10
     },
