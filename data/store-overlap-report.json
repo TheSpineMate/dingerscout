@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T16:51:32.236Z",
+  "generatedAt": "2026-12-19T20:00:03.327Z",
   "totalComparedModels": 1995,
   "stores": [
     {
@@ -42,7 +42,7 @@
       "type": "retailer",
       "merchantGroup": "bullpensports-ca",
       "totalGear": 759,
-      "inStockGear": 706,
+      "inStockGear": 705,
       "participatesInComparisons": 332,
       "uniqueComparisonsEnabled": 108,
       "bestPriceCount": 138
@@ -59,7 +59,7 @@
       "totalGear": 748,
       "inStockGear": 458,
       "participatesInComparisons": 178,
-      "uniqueComparisonsEnabled": 47,
+      "uniqueComparisonsEnabled": 48,
       "bestPriceCount": 136
     },
     {
@@ -161,7 +161,7 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "diamondsportgear",
-      "totalGear": 923,
+      "totalGear": 922,
       "inStockGear": 838,
       "participatesInComparisons": 382,
       "uniqueComparisonsEnabled": 119,
@@ -192,7 +192,7 @@
       "type": "retailer",
       "merchantGroup": "spcsports",
       "totalGear": 1547,
-      "inStockGear": 848,
+      "inStockGear": 847,
       "participatesInComparisons": 238,
       "uniqueComparisonsEnabled": 64,
       "bestPriceCount": 57
@@ -282,10 +282,10 @@
       "type": "retailer",
       "merchantGroup": "baselinesports-ca",
       "totalGear": 322,
-      "inStockGear": 229,
-      "participatesInComparisons": 57,
+      "inStockGear": 227,
+      "participatesInComparisons": 56,
       "uniqueComparisonsEnabled": 21,
-      "bestPriceCount": 36
+      "bestPriceCount": 35
     },
     {
       "storeId": "hitafterhit",
@@ -296,10 +296,10 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "hitafterhit",
-      "totalGear": 1193,
-      "inStockGear": 1014,
+      "totalGear": 1196,
+      "inStockGear": 1017,
       "participatesInComparisons": 349,
-      "uniqueComparisonsEnabled": 107,
+      "uniqueComparisonsEnabled": 108,
       "bestPriceCount": 32
     },
     {
@@ -374,7 +374,7 @@
       "totalGear": 119,
       "inStockGear": 107,
       "participatesInComparisons": 67,
-      "uniqueComparisonsEnabled": 16,
+      "uniqueComparisonsEnabled": 17,
       "bestPriceCount": 19
     },
     {
@@ -417,8 +417,8 @@
       "type": "brand",
       "merchantGroup": "amer-sports-official",
       "totalGear": 236,
-      "inStockGear": 134,
-      "participatesInComparisons": 86,
+      "inStockGear": 129,
+      "participatesInComparisons": 81,
       "uniqueComparisonsEnabled": 19,
       "bestPriceCount": 10
     },
@@ -603,6 +603,21 @@
       "bestPriceCount": 2
     },
     {
+      "storeId": "kr3bats",
+      "storeName": "KR3 Bats Official",
+      "domain": "kr3bats.com",
+      "country": "CA",
+      "zone": "ca",
+      "currency": "CAD",
+      "type": "brand",
+      "merchantGroup": "kr3bats",
+      "totalGear": 62,
+      "inStockGear": 51,
+      "participatesInComparisons": 12,
+      "uniqueComparisonsEnabled": 6,
+      "bestPriceCount": 2
+    },
+    {
       "storeId": "warstic",
       "storeName": "Warstic Official",
       "domain": "warstic.com",
@@ -675,21 +690,6 @@
       "inStockGear": 48,
       "participatesInComparisons": 23,
       "uniqueComparisonsEnabled": 4,
-      "bestPriceCount": 1
-    },
-    {
-      "storeId": "kr3bats",
-      "storeName": "KR3 Bats Official",
-      "domain": "kr3bats.com",
-      "country": "CA",
-      "zone": "ca",
-      "currency": "CAD",
-      "type": "brand",
-      "merchantGroup": "kr3bats",
-      "totalGear": 62,
-      "inStockGear": 51,
-      "participatesInComparisons": 12,
-      "uniqueComparisonsEnabled": 5,
       "bestPriceCount": 1
     },
     {

@@ -1,6 +1,6 @@
 {
   "floorDate": "2026-12-18",
-  "updatedAt": "2026-12-19T16:51:33.266Z",
+  "updatedAt": "2026-12-19T20:00:04.177Z",
   "products": {
     "2027-rawlings-icon-the-chosen-one-3-bbcor-baseball-bat-rbb7ione3-3-nzq0": [
       {
@@ -6275,7 +6275,7 @@
       },
       {
         "d": "2026-12-19",
-        "p": 77.92
+        "p": 127.45
       }
     ],
     "rawlings-shut-out-13-fastpitch-softball-glove-koun": [
@@ -92707,7 +92707,7 @@
       },
       {
         "d": "2026-12-19",
-        "p": 315.86
+        "p": 316.56
       }
     ],
     "marucci-rckless-rewind-composite-cream-baseball-bat-10-6g29": [
@@ -111972,6 +111972,18 @@
       {
         "d": "2026-12-19",
         "p": 399.95
+      }
+    ],
+    "rawlings-heart-of-the-hide-timeless-series-11-75-inch-infield-glove-h5nf": [
+      {
+        "d": "2026-12-19",
+        "p": 329.99
+      }
+    ],
+    "rawlings-heart-of-the-hide-timeless-series-11-5-inch-infield-glove-n6d1": [
+      {
+        "d": "2026-12-19",
+        "p": 329.99
       }
     ]
   }
