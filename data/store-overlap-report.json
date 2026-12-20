@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T04:51:25.565Z",
-  "totalComparedModels": 1994,
+  "generatedAt": "2026-12-20T10:26:12.956Z",
+  "totalComparedModels": 1992,
   "stores": [
     {
       "storeId": "sourceforsports-ca",
@@ -45,7 +45,7 @@
       "inStockGear": 705,
       "participatesInComparisons": 332,
       "uniqueComparisonsEnabled": 108,
-      "bestPriceCount": 138
+      "bestPriceCount": 139
     },
     {
       "storeId": "homerunsports",
@@ -73,9 +73,9 @@
       "merchantGroup": "smashit-anarchy-group",
       "totalGear": 1918,
       "inStockGear": 763,
-      "participatesInComparisons": 327,
-      "uniqueComparisonsEnabled": 125,
-      "bestPriceCount": 132
+      "participatesInComparisons": 326,
+      "uniqueComparisonsEnabled": 124,
+      "bestPriceCount": 131
     },
     {
       "storeId": "cheapbats",
@@ -133,8 +133,8 @@
       "merchantGroup": "unitedsport-ca",
       "totalGear": 447,
       "inStockGear": 444,
-      "participatesInComparisons": 179,
-      "uniqueComparisonsEnabled": 91,
+      "participatesInComparisons": 178,
+      "uniqueComparisonsEnabled": 90,
       "bestPriceCount": 89
     },
     {
@@ -162,10 +162,10 @@
       "type": "retailer",
       "merchantGroup": "diamondsportgear",
       "totalGear": 922,
-      "inStockGear": 837,
+      "inStockGear": 836,
       "participatesInComparisons": 381,
       "uniqueComparisonsEnabled": 119,
-      "bestPriceCount": 75
+      "bestPriceCount": 74
     },
     {
       "storeId": "baseballbargains",
@@ -282,10 +282,10 @@
       "type": "retailer",
       "merchantGroup": "baselinesports-ca",
       "totalGear": 322,
-      "inStockGear": 227,
-      "participatesInComparisons": 56,
-      "uniqueComparisonsEnabled": 21,
-      "bestPriceCount": 35
+      "inStockGear": 226,
+      "participatesInComparisons": 55,
+      "uniqueComparisonsEnabled": 20,
+      "bestPriceCount": 34
     },
     {
       "storeId": "hitafterhit",
@@ -627,9 +627,9 @@
       "type": "brand",
       "merchantGroup": "warstic",
       "totalGear": 194,
-      "inStockGear": 111,
-      "participatesInComparisons": 5,
-      "uniqueComparisonsEnabled": 4,
+      "inStockGear": 110,
+      "participatesInComparisons": 4,
+      "uniqueComparisonsEnabled": 3,
       "bestPriceCount": 2
     },
     {
