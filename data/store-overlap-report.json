@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T20:00:03.327Z",
-  "totalComparedModels": 1995,
+  "generatedAt": "2026-12-20T04:51:25.565Z",
+  "totalComparedModels": 1994,
   "stores": [
     {
       "storeId": "sourceforsports-ca",
@@ -27,7 +27,7 @@
       "type": "retailer",
       "merchantGroup": "headbangersports",
       "totalGear": 759,
-      "inStockGear": 734,
+      "inStockGear": 732,
       "participatesInComparisons": 406,
       "uniqueComparisonsEnabled": 112,
       "bestPriceCount": 164
@@ -73,8 +73,8 @@
       "merchantGroup": "smashit-anarchy-group",
       "totalGear": 1918,
       "inStockGear": 763,
-      "participatesInComparisons": 328,
-      "uniqueComparisonsEnabled": 126,
+      "participatesInComparisons": 327,
+      "uniqueComparisonsEnabled": 125,
       "bestPriceCount": 132
     },
     {
@@ -87,10 +87,10 @@
       "type": "retailer",
       "merchantGroup": "cheapbats",
       "totalGear": 1760,
-      "inStockGear": 1158,
-      "participatesInComparisons": 342,
-      "uniqueComparisonsEnabled": 126,
-      "bestPriceCount": 112
+      "inStockGear": 1156,
+      "participatesInComparisons": 341,
+      "uniqueComparisonsEnabled": 125,
+      "bestPriceCount": 111
     },
     {
       "storeId": "directsports",
@@ -102,7 +102,7 @@
       "type": "retailer",
       "merchantGroup": "directsports",
       "totalGear": 796,
-      "inStockGear": 777,
+      "inStockGear": 776,
       "participatesInComparisons": 387,
       "uniqueComparisonsEnabled": 104,
       "bestPriceCount": 105
@@ -118,8 +118,8 @@
       "merchantGroup": "sportsexcellence-group",
       "totalGear": 1593,
       "inStockGear": 781,
-      "participatesInComparisons": 292,
-      "uniqueComparisonsEnabled": 93,
+      "participatesInComparisons": 293,
+      "uniqueComparisonsEnabled": 94,
       "bestPriceCount": 104
     },
     {
@@ -131,11 +131,11 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "unitedsport-ca",
-      "totalGear": 448,
-      "inStockGear": 445,
-      "participatesInComparisons": 180,
-      "uniqueComparisonsEnabled": 92,
-      "bestPriceCount": 90
+      "totalGear": 447,
+      "inStockGear": 444,
+      "participatesInComparisons": 179,
+      "uniqueComparisonsEnabled": 91,
+      "bestPriceCount": 89
     },
     {
       "storeId": "mvpathleticsupplies",
@@ -162,8 +162,8 @@
       "type": "retailer",
       "merchantGroup": "diamondsportgear",
       "totalGear": 922,
-      "inStockGear": 838,
-      "participatesInComparisons": 382,
+      "inStockGear": 837,
+      "participatesInComparisons": 381,
       "uniqueComparisonsEnabled": 119,
       "bestPriceCount": 75
     },
@@ -192,7 +192,7 @@
       "type": "retailer",
       "merchantGroup": "spcsports",
       "totalGear": 1547,
-      "inStockGear": 847,
+      "inStockGear": 838,
       "participatesInComparisons": 238,
       "uniqueComparisonsEnabled": 64,
       "bestPriceCount": 57
@@ -209,8 +209,8 @@
       "totalGear": 363,
       "inStockGear": 363,
       "participatesInComparisons": 131,
-      "uniqueComparisonsEnabled": 44,
-      "bestPriceCount": 51
+      "uniqueComparisonsEnabled": 45,
+      "bestPriceCount": 52
     },
     {
       "storeId": "baseballexpress",
@@ -224,7 +224,7 @@
       "totalGear": 845,
       "inStockGear": 644,
       "participatesInComparisons": 178,
-      "uniqueComparisonsEnabled": 71,
+      "uniqueComparisonsEnabled": 72,
       "bestPriceCount": 47
     },
     {
@@ -253,8 +253,8 @@
       "merchantGroup": "27baseball",
       "totalGear": 298,
       "inStockGear": 298,
-      "participatesInComparisons": 115,
-      "uniqueComparisonsEnabled": 59,
+      "participatesInComparisons": 114,
+      "uniqueComparisonsEnabled": 58,
       "bestPriceCount": 39
     },
     {
@@ -269,7 +269,7 @@
       "totalGear": 289,
       "inStockGear": 155,
       "participatesInComparisons": 96,
-      "uniqueComparisonsEnabled": 34,
+      "uniqueComparisonsEnabled": 35,
       "bestPriceCount": 37
     },
     {
@@ -296,8 +296,8 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "hitafterhit",
-      "totalGear": 1196,
-      "inStockGear": 1017,
+      "totalGear": 1198,
+      "inStockGear": 1019,
       "participatesInComparisons": 349,
       "uniqueComparisonsEnabled": 108,
       "bestPriceCount": 32
@@ -311,8 +311,8 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "sportsexcellence-group",
-      "totalGear": 240,
-      "inStockGear": 237,
+      "totalGear": 239,
+      "inStockGear": 236,
       "participatesInComparisons": 106,
       "uniqueComparisonsEnabled": 37,
       "bestPriceCount": 31
@@ -327,7 +327,7 @@
       "type": "retailer",
       "merchantGroup": "ausport-au",
       "totalGear": 781,
-      "inStockGear": 293,
+      "inStockGear": 292,
       "participatesInComparisons": 116,
       "uniqueComparisonsEnabled": 46,
       "bestPriceCount": 29
@@ -387,8 +387,8 @@
       "type": "brand",
       "merchantGroup": "amer-sports-official",
       "totalGear": 208,
-      "inStockGear": 143,
-      "participatesInComparisons": 116,
+      "inStockGear": 142,
+      "participatesInComparisons": 115,
       "uniqueComparisonsEnabled": 18,
       "bestPriceCount": 15
     },
@@ -417,8 +417,8 @@
       "type": "brand",
       "merchantGroup": "amer-sports-official",
       "totalGear": 236,
-      "inStockGear": 129,
-      "participatesInComparisons": 81,
+      "inStockGear": 130,
+      "participatesInComparisons": 82,
       "uniqueComparisonsEnabled": 19,
       "bestPriceCount": 10
     },
@@ -432,8 +432,8 @@
       "type": "retailer",
       "merchantGroup": "sourceforsports-group",
       "totalGear": 267,
-      "inStockGear": 118,
-      "participatesInComparisons": 68,
+      "inStockGear": 117,
+      "participatesInComparisons": 67,
       "uniqueComparisonsEnabled": 29,
       "bestPriceCount": 10
     },
@@ -687,7 +687,7 @@
       "type": "retailer",
       "merchantGroup": "dugout-nz",
       "totalGear": 55,
-      "inStockGear": 48,
+      "inStockGear": 47,
       "participatesInComparisons": 23,
       "uniqueComparisonsEnabled": 4,
       "bestPriceCount": 1
