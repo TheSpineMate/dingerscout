@@ -1,6 +1,6 @@
 {
   "floorDate": "2026-12-18",
-  "updatedAt": "2026-12-20T10:26:14.195Z",
+  "updatedAt": "2026-12-20T16:51:36.928Z",
   "products": {
     "2027-rawlings-icon-the-chosen-one-3-bbcor-baseball-bat-rbb7ione3-3-nzq0": [
       {
@@ -5501,7 +5501,7 @@
       },
       {
         "d": "2026-12-20",
-        "p": 90.04
+        "p": 89.96
       }
     ],
     "mizuno-finch-fastpitch-softball-bat-2026-vg17": [
@@ -15741,7 +15741,7 @@
       },
       {
         "d": "2026-12-20",
-        "p": 75
+        "p": 149.95
       }
     ],
     "akadema-ace-70-13-utility-fastpitch-series-ksnp": [
@@ -129647,7 +129647,7 @@
       },
       {
         "d": "2026-12-20",
-        "p": 316.56
+        "p": 315.86
       }
     ],
     "marucci-rckless-rewind-composite-cream-baseball-bat-10-6g29": [
@@ -149387,7 +149387,7 @@
       },
       {
         "d": "2026-12-20",
-        "p": 400
+        "p": 399.95
       }
     ],
     "mizuno-global-elite-gge-400-11-5-baseball-glove-313400-50ye": [
@@ -156600,6 +156600,18 @@
       {
         "d": "2026-12-20",
         "p": 329.99
+      }
+    ],
+    "wilson-a500-siren-12-youth-baseball-glove-3993": [
+      {
+        "d": "2026-12-20",
+        "p": 69.26
+      }
+    ],
+    "louisville-slugger-prime-ra13-acuna-youth-baseball-bat-9iuv": [
+      {
+        "d": "2026-12-20",
+        "p": 110.82
       }
     ]
   }

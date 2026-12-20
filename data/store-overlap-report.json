@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T10:26:12.956Z",
+  "generatedAt": "2026-12-20T16:51:35.721Z",
   "totalComparedModels": 1992,
   "stores": [
     {
@@ -28,8 +28,8 @@
       "merchantGroup": "headbangersports",
       "totalGear": 759,
       "inStockGear": 732,
-      "participatesInComparisons": 406,
-      "uniqueComparisonsEnabled": 112,
+      "participatesInComparisons": 404,
+      "uniqueComparisonsEnabled": 111,
       "bestPriceCount": 164
     },
     {
@@ -101,7 +101,7 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "directsports",
-      "totalGear": 796,
+      "totalGear": 795,
       "inStockGear": 776,
       "participatesInComparisons": 387,
       "uniqueComparisonsEnabled": 104,
@@ -135,7 +135,7 @@
       "inStockGear": 444,
       "participatesInComparisons": 178,
       "uniqueComparisonsEnabled": 90,
-      "bestPriceCount": 89
+      "bestPriceCount": 88
     },
     {
       "storeId": "mvpathleticsupplies",
@@ -206,8 +206,8 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "lesandlot",
-      "totalGear": 363,
-      "inStockGear": 363,
+      "totalGear": 365,
+      "inStockGear": 365,
       "participatesInComparisons": 131,
       "uniqueComparisonsEnabled": 45,
       "bestPriceCount": 52
@@ -371,11 +371,11 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "dropzonesportsgear",
-      "totalGear": 119,
-      "inStockGear": 107,
+      "totalGear": 117,
+      "inStockGear": 106,
       "participatesInComparisons": 67,
       "uniqueComparisonsEnabled": 17,
-      "bestPriceCount": 19
+      "bestPriceCount": 18
     },
     {
       "storeId": "wilson",
@@ -387,10 +387,10 @@
       "type": "brand",
       "merchantGroup": "amer-sports-official",
       "totalGear": 208,
-      "inStockGear": 142,
-      "participatesInComparisons": 115,
+      "inStockGear": 143,
+      "participatesInComparisons": 116,
       "uniqueComparisonsEnabled": 18,
-      "bestPriceCount": 15
+      "bestPriceCount": 16
     },
     {
       "storeId": "skatersedge-ca",
@@ -419,8 +419,8 @@
       "totalGear": 236,
       "inStockGear": 130,
       "participatesInComparisons": 82,
-      "uniqueComparisonsEnabled": 19,
-      "bestPriceCount": 10
+      "uniqueComparisonsEnabled": 20,
+      "bestPriceCount": 11
     },
     {
       "storeId": "timeoutsports-ca",
