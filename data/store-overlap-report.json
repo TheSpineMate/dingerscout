@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T20:19:53.809Z",
-  "totalComparedModels": 1991,
+  "generatedAt": "2026-12-21T04:51:20.722Z",
+  "totalComparedModels": 1990,
   "stores": [
     {
       "storeId": "sourceforsports-ca",
@@ -102,7 +102,7 @@
       "type": "retailer",
       "merchantGroup": "directsports",
       "totalGear": 795,
-      "inStockGear": 776,
+      "inStockGear": 774,
       "participatesInComparisons": 387,
       "uniqueComparisonsEnabled": 104,
       "bestPriceCount": 105
@@ -296,11 +296,11 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "hitafterhit",
-      "totalGear": 1202,
-      "inStockGear": 1023,
+      "totalGear": 1205,
+      "inStockGear": 1026,
       "participatesInComparisons": 349,
-      "uniqueComparisonsEnabled": 108,
-      "bestPriceCount": 32
+      "uniqueComparisonsEnabled": 109,
+      "bestPriceCount": 33
     },
     {
       "storeId": "bigleaguesports-ca",
@@ -327,8 +327,8 @@
       "type": "retailer",
       "merchantGroup": "ausport-au",
       "totalGear": 781,
-      "inStockGear": 292,
-      "participatesInComparisons": 116,
+      "inStockGear": 290,
+      "participatesInComparisons": 115,
       "uniqueComparisonsEnabled": 46,
       "bestPriceCount": 29
     },
@@ -373,7 +373,7 @@
       "merchantGroup": "dropzonesportsgear",
       "totalGear": 117,
       "inStockGear": 106,
-      "participatesInComparisons": 67,
+      "participatesInComparisons": 66,
       "uniqueComparisonsEnabled": 17,
       "bestPriceCount": 18
     },
@@ -408,21 +408,6 @@
       "bestPriceCount": 12
     },
     {
-      "storeId": "slugger",
-      "storeName": "Louisville Slugger Official",
-      "domain": "slugger.com",
-      "country": "US",
-      "zone": "us",
-      "currency": "USD",
-      "type": "brand",
-      "merchantGroup": "amer-sports-official",
-      "totalGear": 236,
-      "inStockGear": 129,
-      "participatesInComparisons": 81,
-      "uniqueComparisonsEnabled": 20,
-      "bestPriceCount": 11
-    },
-    {
       "storeId": "timeoutsports-ca",
       "storeName": "Time Out Source for Sports",
       "domain": "timeoutsports.ca",
@@ -432,7 +417,7 @@
       "type": "retailer",
       "merchantGroup": "sourceforsports-group",
       "totalGear": 267,
-      "inStockGear": 117,
+      "inStockGear": 116,
       "participatesInComparisons": 67,
       "uniqueComparisonsEnabled": 29,
       "bestPriceCount": 10
@@ -451,6 +436,21 @@
       "participatesInComparisons": 36,
       "uniqueComparisonsEnabled": 17,
       "bestPriceCount": 10
+    },
+    {
+      "storeId": "slugger",
+      "storeName": "Louisville Slugger Official",
+      "domain": "slugger.com",
+      "country": "US",
+      "zone": "us",
+      "currency": "USD",
+      "type": "brand",
+      "merchantGroup": "amer-sports-official",
+      "totalGear": 236,
+      "inStockGear": 127,
+      "participatesInComparisons": 80,
+      "uniqueComparisonsEnabled": 19,
+      "bestPriceCount": 9
     },
     {
       "storeId": "strikezonesports-au",
@@ -672,7 +672,7 @@
       "type": "retailer",
       "merchantGroup": "batcavesports-au",
       "totalGear": 186,
-      "inStockGear": 186,
+      "inStockGear": 185,
       "participatesInComparisons": 48,
       "uniqueComparisonsEnabled": 17,
       "bestPriceCount": 1
@@ -687,7 +687,7 @@
       "type": "retailer",
       "merchantGroup": "dugout-nz",
       "totalGear": 55,
-      "inStockGear": 47,
+      "inStockGear": 46,
       "participatesInComparisons": 23,
       "uniqueComparisonsEnabled": 4,
       "bestPriceCount": 1
@@ -777,7 +777,7 @@
       "type": "retailer",
       "merchantGroup": "softballsuperstore-nz",
       "totalGear": 40,
-      "inStockGear": 33,
+      "inStockGear": 34,
       "participatesInComparisons": 2,
       "uniqueComparisonsEnabled": 1,
       "bestPriceCount": 1
