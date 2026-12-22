@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T04:51:25.518Z",
+  "generatedAt": "2026-12-22T12:03:43.515Z",
   "totalComparedModels": 1991,
   "stores": [
     {
@@ -312,7 +312,7 @@
       "type": "retailer",
       "merchantGroup": "hitafterhit",
       "totalGear": 1205,
-      "inStockGear": 1023,
+      "inStockGear": 1022,
       "participatesInComparisons": 349,
       "uniqueComparisonsEnabled": 110,
       "bestPriceCount": 30
@@ -387,7 +387,7 @@
       "type": "brand",
       "merchantGroup": "amer-sports-official",
       "totalGear": 208,
-      "inStockGear": 143,
+      "inStockGear": 142,
       "participatesInComparisons": 115,
       "uniqueComparisonsEnabled": 19,
       "bestPriceCount": 15
@@ -656,7 +656,7 @@
       "currency": "AUD",
       "type": "retailer",
       "merchantGroup": "batcavesports-au",
-      "totalGear": 189,
+      "totalGear": 185,
       "inStockGear": 185,
       "participatesInComparisons": 47,
       "uniqueComparisonsEnabled": 17,
