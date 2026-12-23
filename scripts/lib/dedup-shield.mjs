@@ -102,9 +102,19 @@ export function buildCanonicalDedupKey(p, siteKind) {
   }
 
   const tokenSource = siteKind === 'striking' ? `${rawTitle} ${String(p.slug || '').replace(/-/g, ' ')}` : rawTitle;
-  const cleaned = tokenSource
+  let preCleaned = tokenSource
+    .replace(/¾/g, ' 3/4 ')
+    .replace(/⅝/g, ' 5/8 ')
+    .replace(/¼/g, ' 1/4 ')
+    .replace(/½/g, ' 1/2 ')
     .replace(/\(\s*-(?:3|5|8|9|10|11|12)\s*\)/g, ' ')
-    .replace(/\b-(?:3|5|8|9|10|11|12)(?:oz)?\b/g, ' ')
+    .replace(/(?<=^|[\s(,/:-])-(?:3|4|5|6\.5|7|8|9|10|11|12)(?:oz)?(?=$|[\s),/])/g, ' ');
+  if (siteKind === 'dinger' && p.category !== 'fielding-gloves') {
+    preCleaned = preCleaned
+      .replace(/\b2\s*(?:5\/8|3\/4|1\/4)\s*(?:"|\u201D|''|in(?:ch(?:es)?)?)?/g, ' ')
+      .replace(/\b2\.(?:625|75|25)\s*(?:"|\u201D|''|in(?:ch(?:es)?)?)?/g, ' ');
+  }
+  const cleaned = preCleaned
     .replace(/\bmicrofibre\b/g, 'microfiber')
     .replace(/\bcatcher'?s\b/g, 'catchers')
     .replace(/[^a-z0-9.+/-]+/g, ' ')
@@ -122,9 +132,12 @@ export function buildCanonicalDedupKey(p, siteKind) {
     }
     if (brandParts.has(t)) continue;
     if (CAT_STOPWORDS.has(t)) continue;
-    if (siteKind === 'dinger' && p.category !== 'fielding-gloves') {
-      if (BAT_SKU_RE.test(t)) continue;
-      if (/^(?:bbcor|usssa|usa|bpf|drop|\d+oz|202[0-8])$/.test(t)) continue;
+    if (siteKind === 'dinger') {
+      if (/^(?:youth|adult|adults|senior|sr|junior)$/.test(t)) continue;
+      if (p.category !== 'fielding-gloves') {
+        if (BAT_SKU_RE.test(t)) continue;
+        if (/^(?:bbcor|usssa|usa|usabat|utrip|bpf|drop|\d+oz|202[0-8])$/.test(t)) continue;
+      }
     }
     if (siteKind === 'striking' && t === 'microfiber' && p.material === 'microfiber') continue;
     if (siteKind === 'striking' && /^(?:velcro|lace|up|lace-up)$/.test(t)) continue;
