@@ -17,7 +17,7 @@
   "contactEmail": "sunspineia@gmail.com",
   "impactVerification": "",
   "cfAnalyticsToken": "76e30bb530a7463c93ea7fcd10e01555",
-  "communityApiUrl": "",
+  "communityApiUrl": "https://scout-community.sunspineia.workers.dev",
   "categories": [
     {
       "id": "bbcor-bats",
