@@ -70,8 +70,14 @@ export function buildGuides(catalog) {
       metaTitle: 'BBCOR vs. USSSA vs. USA Baseball Bat Certification Rules (2026)',
       metaDescription: `Clear league certification rules for BBCOR (-3), USSSA 1.15 BPF, and USA Baseball bats, backed by live stock and pricing across ${storeCount} diamond shops.`,
       readingMinutes: 5,
+      faqs: [
+        ['Are USSSA baseball bats legal in Little League?', 'No. Little League International, Cal Ripken, and Babe Ruth strictly ban USSSA 1.15 BPF bats and require the USA Baseball stamp.'],
+        ['When is a BBCOR -3 bat mandatory?', 'All NFHS High School varsity/JV, NCAA college, and most 14U leagues require the BBCOR .50 (-3) certification stamp or a solid wood bat.'],
+        ['What is the difference between 1-piece alloy and 2-piece hybrid bats?', 'One-piece alloys offer maximum stiff feedback with zero break-in, while two-piece hybrids pair an alloy barrel with a composite handle to absorb cold-weather hand sting.']
+      ],
       bodyHtml: `
-        <p class="guide-lead">Buying the wrong barrel stamp is the single most expensive mistake in youth and high school baseball. An umpire will pull an uncertified bat out of the game on the first pitch, and once the wrapper comes off a composite barrel, almost no shop accepts returns.</p>
+        <p class="guide-lead">Buying the wrong barrel stamp is the single most expensive mistake in youth and high school baseball. Check your exact legal certification and inspect 3D barrel diameters below.</p>
+        <div data-guide-lab="baseball-rules-3d"></div>
 
         <div class="guide-stat-callout">
           <strong>Live Market Snapshot Across ${storeCount} Tracked Shops:</strong>
@@ -112,8 +118,14 @@ export function buildGuides(catalog) {
       metaTitle: 'Baseball & Fastpitch Bat Size Chart: Length & Drop Guide (2026)',
       metaDescription: 'Practical height and weight sizing charts for BBCOR (-3), travel ball (-10, -8, -5), and fastpitch softball (-11, -10, -9, -8) bats.',
       readingMinutes: 5,
+      faqs: [
+        ['How do I know if a baseball bat is too heavy?', 'Hold the bat straight out to the side by the knob with one hand for 30 seconds. If the barrel dips or your arm shakes early, drop 1 inch or step to a lighter ounce drop.'],
+        ['What bat drop is standard in fastpitch softball?', 'Drop -10 (for example 32 inch / 22 oz) is the universal fastpitch standard from 12U through college, with -11 for younger/slap hitters and -9/-8 for varsity power hitters.'],
+        ['When should a youth player switch from -10 to -8 or -5?', 'Most travel players move from -10 to -8 at 11U-12U and use a -5 transition bat at 13U so the jump to mandatory -3 BBCOR at 14U feels smooth.']
+      ],
       bodyHtml: `
-        <p class="guide-lead">Swinging a bat that is one inch too long or two ounces too heavy drops bat speed far more than extra barrel mass adds exit velocity. Because clearance sales often discount only extreme lengths (like 30" BBCOR or 34" -8), always lock in your exact length and drop before comparing shop prices.</p>
+        <p class="guide-lead">Swinging a bat that is one inch too long or two ounces too heavy drops bat speed far more than extra barrel mass adds exit velocity. Dial in your exact inch length and ounce drop below.</p>
+        <div data-guide-lab="baseball-bat-sizer"></div>
 
         <div class="guide-stat-callout">
           <strong>Fastpitch &amp; Baseball Live Pricing:</strong>
@@ -163,8 +175,14 @@ export function buildGuides(catalog) {
       metaTitle: 'Baseball & Fastpitch Fielding Glove Size & Web Guide (2026)',
       metaDescription: `Position-by-position sizing for infield, outfield, pitcher, first base, and catcher leather gloves, with live prices across ${storeCount} shops.`,
       readingMinutes: 5,
+      faqs: [
+        ['Does RHT mean the glove goes on my right hand or left hand?', 'RHT (Right Hand Throw) means you throw with your right hand and wear the glove on your LEFT hand. LHT (Left Hand Throw) goes on your RIGHT hand.'],
+        ['What size glove do shortstops and second basemen use?', 'Adult baseball middle infielders typically use 11.25" to 11.5" gloves with an I-Web or H-Web for lightning-fast double-play ball transfers.'],
+        ['What is the difference between Wilson A2000 / Heart of the Hide and Kip leather?', 'A2000 and Rawlings Heart of the Hide use durable pro steerhide that holds pocket shape for years; Pro Preferred and A2K use lighter, tighter-grained kip leather.']
+      ],
       bodyHtml: `
-        <p class="guide-lead">First rule of online glove shopping: <strong>RHT (Right Hand Throw)</strong> means you throw with your right arm and wear the glove on your <strong>left hand</strong>. <strong>LHT (Left Hand Throw)</strong> means you throw left-handed and wear the glove on your right hand. Because LHT stock often clears out $40 to $90 cheaper than RHT on the exact same model, always click your throwing hand filter on DingerScout before clicking through to a shop.</p>
+        <p class="guide-lead">First rule of online glove shopping: <strong>RHT (Right Hand Throw)</strong> wears the glove on your <strong>left hand</strong>; <strong>LHT (Left Hand Throw)</strong> wears it on your <strong>right hand</strong>. Click any position on our interactive diamond below to lock in your exact pattern size and web.</p>
+        <div data-guide-lab="baseball-glove-diamond"></div>
 
         <div class="guide-stat-callout">
           <strong>Live Leather Glove Market:</strong>
