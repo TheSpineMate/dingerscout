@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:43:15.606Z",
+  "generatedAt": "2026-12-23T04:51:42.040Z",
   "totalComparedModels": 1994,
   "stores": [
     {
@@ -11,10 +11,10 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "sourceforsports-group",
-      "totalGear": 811,
-      "inStockGear": 811,
-      "participatesInComparisons": 410,
-      "uniqueComparisonsEnabled": 119,
+      "totalGear": 793,
+      "inStockGear": 793,
+      "participatesInComparisons": 403,
+      "uniqueComparisonsEnabled": 117,
       "bestPriceCount": 207
     },
     {
@@ -26,11 +26,11 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "headbangersports",
-      "totalGear": 759,
-      "inStockGear": 732,
-      "participatesInComparisons": 401,
+      "totalGear": 760,
+      "inStockGear": 733,
+      "participatesInComparisons": 402,
       "uniqueComparisonsEnabled": 113,
-      "bestPriceCount": 162
+      "bestPriceCount": 163
     },
     {
       "storeId": "bullpensports-ca",
@@ -44,7 +44,7 @@
       "totalGear": 748,
       "inStockGear": 719,
       "participatesInComparisons": 336,
-      "uniqueComparisonsEnabled": 109,
+      "uniqueComparisonsEnabled": 110,
       "bestPriceCount": 138
     },
     {
@@ -104,7 +104,7 @@
       "totalGear": 795,
       "inStockGear": 777,
       "participatesInComparisons": 385,
-      "uniqueComparisonsEnabled": 102,
+      "uniqueComparisonsEnabled": 103,
       "bestPriceCount": 106
     },
     {
@@ -117,7 +117,7 @@
       "type": "retailer",
       "merchantGroup": "sportsexcellence-group",
       "totalGear": 1593,
-      "inStockGear": 785,
+      "inStockGear": 784,
       "participatesInComparisons": 294,
       "uniqueComparisonsEnabled": 96,
       "bestPriceCount": 106
@@ -162,7 +162,7 @@
       "type": "retailer",
       "merchantGroup": "diamondsportgear",
       "totalGear": 923,
-      "inStockGear": 832,
+      "inStockGear": 831,
       "participatesInComparisons": 379,
       "uniqueComparisonsEnabled": 120,
       "bestPriceCount": 75
@@ -180,7 +180,7 @@
       "inStockGear": 509,
       "participatesInComparisons": 273,
       "uniqueComparisonsEnabled": 71,
-      "bestPriceCount": 73
+      "bestPriceCount": 72
     },
     {
       "storeId": "spcsports",
@@ -195,7 +195,7 @@
       "inStockGear": 838,
       "participatesInComparisons": 238,
       "uniqueComparisonsEnabled": 63,
-      "bestPriceCount": 57
+      "bestPriceCount": 56
     },
     {
       "storeId": "lesandlot",
@@ -223,9 +223,9 @@
       "merchantGroup": "teamexpress-group",
       "totalGear": 690,
       "inStockGear": 646,
-      "participatesInComparisons": 180,
-      "uniqueComparisonsEnabled": 71,
-      "bestPriceCount": 48
+      "participatesInComparisons": 179,
+      "uniqueComparisonsEnabled": 70,
+      "bestPriceCount": 47
     },
     {
       "storeId": "centretownsports",
@@ -296,10 +296,10 @@
       "currency": "AUD",
       "type": "retailer",
       "merchantGroup": "ausport-au",
-      "totalGear": 781,
-      "inStockGear": 288,
+      "totalGear": 787,
+      "inStockGear": 285,
       "participatesInComparisons": 113,
-      "uniqueComparisonsEnabled": 46,
+      "uniqueComparisonsEnabled": 47,
       "bestPriceCount": 32
     },
     {
@@ -327,7 +327,7 @@
       "type": "retailer",
       "merchantGroup": "hitafterhit",
       "totalGear": 1206,
-      "inStockGear": 1024,
+      "inStockGear": 1022,
       "participatesInComparisons": 349,
       "uniqueComparisonsEnabled": 110,
       "bestPriceCount": 30
@@ -356,8 +356,8 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "charlierosebaseball",
-      "totalGear": 780,
-      "inStockGear": 780,
+      "totalGear": 785,
+      "inStockGear": 785,
       "participatesInComparisons": 346,
       "uniqueComparisonsEnabled": 120,
       "bestPriceCount": 22
@@ -603,6 +603,21 @@
       "bestPriceCount": 2
     },
     {
+      "storeId": "diamondone-au",
+      "storeName": "Diamond One",
+      "domain": "diamondone.com.au",
+      "country": "AU",
+      "zone": "au",
+      "currency": "AUD",
+      "type": "retailer",
+      "merchantGroup": "diamondone-au",
+      "totalGear": 30,
+      "inStockGear": 27,
+      "participatesInComparisons": 6,
+      "uniqueComparisonsEnabled": 3,
+      "bestPriceCount": 2
+    },
+    {
       "storeId": "warstic",
       "storeName": "Warstic Official",
       "domain": "warstic.com",
@@ -657,7 +672,7 @@
       "type": "retailer",
       "merchantGroup": "batcavesports-au",
       "totalGear": 185,
-      "inStockGear": 185,
+      "inStockGear": 184,
       "participatesInComparisons": 47,
       "uniqueComparisonsEnabled": 17,
       "bestPriceCount": 1
@@ -671,7 +686,7 @@
       "currency": "NZD",
       "type": "retailer",
       "merchantGroup": "dugout-nz",
-      "totalGear": 55,
+      "totalGear": 54,
       "inStockGear": 45,
       "participatesInComparisons": 24,
       "uniqueComparisonsEnabled": 3,
@@ -808,8 +823,8 @@
       "merchantGroup": "teamexpress-group",
       "totalGear": 229,
       "inStockGear": 212,
-      "participatesInComparisons": 59,
-      "uniqueComparisonsEnabled": 24,
+      "participatesInComparisons": 58,
+      "uniqueComparisonsEnabled": 23,
       "bestPriceCount": 0
     },
     {
@@ -858,21 +873,6 @@
       "bestPriceCount": 0
     },
     {
-      "storeId": "diamondone-au",
-      "storeName": "Diamond One",
-      "domain": "diamondone.com.au",
-      "country": "AU",
-      "zone": "au",
-      "currency": "AUD",
-      "type": "retailer",
-      "merchantGroup": "diamondone-au",
-      "totalGear": 27,
-      "inStockGear": 24,
-      "participatesInComparisons": 4,
-      "uniqueComparisonsEnabled": 2,
-      "bestPriceCount": 0
-    },
-    {
       "storeId": "b45baseball-ca",
       "storeName": "B45 Baseball Official",
       "domain": "b45baseball.com",
@@ -912,7 +912,7 @@
       "type": "brand",
       "merchantGroup": "akadema",
       "totalGear": 64,
-      "inStockGear": 53,
+      "inStockGear": 54,
       "participatesInComparisons": 2,
       "uniqueComparisonsEnabled": 2,
       "bestPriceCount": 0
