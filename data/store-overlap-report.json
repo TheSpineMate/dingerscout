@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T04:51:42.040Z",
-  "totalComparedModels": 1994,
+  "generatedAt": "2026-12-23T11:50:26.205Z",
+  "totalComparedModels": 1993,
   "stores": [
     {
       "storeId": "sourceforsports-ca",
@@ -11,11 +11,11 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "sourceforsports-group",
-      "totalGear": 793,
-      "inStockGear": 793,
-      "participatesInComparisons": 403,
+      "totalGear": 792,
+      "inStockGear": 792,
+      "participatesInComparisons": 402,
       "uniqueComparisonsEnabled": 117,
-      "bestPriceCount": 207
+      "bestPriceCount": 206
     },
     {
       "storeId": "headbangersports",
@@ -72,7 +72,7 @@
       "type": "retailer",
       "merchantGroup": "homerunsports",
       "totalGear": 747,
-      "inStockGear": 452,
+      "inStockGear": 451,
       "participatesInComparisons": 175,
       "uniqueComparisonsEnabled": 49,
       "bestPriceCount": 133
@@ -90,7 +90,7 @@
       "inStockGear": 1152,
       "participatesInComparisons": 340,
       "uniqueComparisonsEnabled": 123,
-      "bestPriceCount": 109
+      "bestPriceCount": 110
     },
     {
       "storeId": "directsports",
@@ -178,8 +178,8 @@
       "merchantGroup": "baseballbargains",
       "totalGear": 713,
       "inStockGear": 509,
-      "participatesInComparisons": 273,
-      "uniqueComparisonsEnabled": 71,
+      "participatesInComparisons": 272,
+      "uniqueComparisonsEnabled": 70,
       "bestPriceCount": 72
     },
     {
@@ -297,10 +297,10 @@
       "type": "retailer",
       "merchantGroup": "ausport-au",
       "totalGear": 787,
-      "inStockGear": 285,
-      "participatesInComparisons": 113,
-      "uniqueComparisonsEnabled": 47,
-      "bestPriceCount": 32
+      "inStockGear": 284,
+      "participatesInComparisons": 112,
+      "uniqueComparisonsEnabled": 46,
+      "bestPriceCount": 31
     },
     {
       "storeId": "bigleaguesports-ca",
@@ -687,8 +687,8 @@
       "type": "retailer",
       "merchantGroup": "dugout-nz",
       "totalGear": 54,
-      "inStockGear": 45,
-      "participatesInComparisons": 24,
+      "inStockGear": 44,
+      "participatesInComparisons": 23,
       "uniqueComparisonsEnabled": 3,
       "bestPriceCount": 1
     },
@@ -866,8 +866,8 @@
       "currency": "EUR",
       "type": "retailer",
       "merchantGroup": "tinino-es",
-      "totalGear": 56,
-      "inStockGear": 56,
+      "totalGear": 54,
+      "inStockGear": 54,
       "participatesInComparisons": 4,
       "uniqueComparisonsEnabled": 4,
       "bestPriceCount": 0
