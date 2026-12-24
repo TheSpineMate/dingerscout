@@ -1,6 +1,6 @@
 {
   "floorDate": "2026-12-18",
-  "updatedAt": "2026-12-24T16:51:50.842Z",
+  "updatedAt": "2026-12-24T21:31:37.547Z",
   "products": {
     "2027-rawlings-icon-the-chosen-one-3-bbcor-baseball-bat-rbb7ione3-3-nzq0": [
       {
@@ -10709,7 +10709,7 @@
       },
       {
         "d": "2026-12-24",
-        "p": 403.79
+        "p": 449.95
       }
     ],
     "2026-easton-ghost-unlimited-8-fastpitch-softball-bat-efp6ghul8-8-fxe4": [
@@ -26341,7 +26341,7 @@
       },
       {
         "d": "2026-12-24",
-        "p": 278.47
+        "p": 329.95
       }
     ],
     "wilson-a2000-classic-1750-model-12-5-baseball-outfield-glove-dqwj": [
@@ -141633,7 +141633,7 @@
       },
       {
         "d": "2026-12-24",
-        "p": 139.23
+        "p": 97.46
       }
     ],
     "rawlings-manny-machado-gameday-maple-bat-s6lo": [
@@ -160355,7 +160355,7 @@
       },
       {
         "d": "2026-12-24",
-        "p": 160.12
+        "p": 128.79
       }
     ],
     "2025-wilson-a2000-baseball-classics-series-1679-12-5-baseball-first-base-mit-rjwi": [
@@ -182386,6 +182386,10 @@
       {
         "d": "2026-12-18",
         "p": 187.02
+      },
+      {
+        "d": "2026-12-24",
+        "p": 187.97
       }
     ],
     "kr3-maple-magnum-m110-xl-composite-baseball-bat-izwq": [
@@ -190351,7 +190355,7 @@
       },
       {
         "d": "2026-12-24",
-        "p": 193.54
+        "p": 194.24
       }
     ],
     "kr3-eagle-magnum-c271xl-53ti": [
@@ -190381,7 +190385,7 @@
       },
       {
         "d": "2026-12-24",
-        "p": 193.54
+        "p": 194.24
       }
     ],
     "kr3-custom-wood-bat-ne6k": [
@@ -190411,7 +190415,7 @@
       },
       {
         "d": "2026-12-24",
-        "p": 193.54
+        "p": 194.24
       }
     ],
     "victus-vandal-lev3-youth-usssa-baseball-bat-8oz-vsbv38-8-61tg": [
@@ -274015,7 +274019,7 @@
       },
       {
         "d": "2026-12-24",
-        "p": 305.63
+        "p": 306.33
       }
     ],
     "rawlings-custom-softball-liberty-advanced-glove-lgun": [
@@ -335726,6 +335730,18 @@
       {
         "d": "2026-12-24",
         "p": 278.47
+      }
+    ],
+    "mark-lumber-hard-maple-pro-stock-baseball-bat-i5iz": [
+      {
+        "d": "2026-12-24",
+        "p": 125.31
+      }
+    ],
+    "kr3-maple-crossover-big-barrel-baseball-bat-jb0c": [
+      {
+        "d": "2026-12-24",
+        "p": 132.27
       }
     ]
   }
