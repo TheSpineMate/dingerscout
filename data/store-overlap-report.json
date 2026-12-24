@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T04:51:01.511Z",
-  "totalComparedModels": 1991,
+  "generatedAt": "2026-12-24T11:57:07.873Z",
+  "totalComparedModels": 1989,
   "stores": [
     {
       "storeId": "sourceforsports-ca",
@@ -13,8 +13,8 @@
       "merchantGroup": "sourceforsports-group",
       "totalGear": 785,
       "inStockGear": 785,
-      "participatesInComparisons": 399,
-      "uniqueComparisonsEnabled": 116,
+      "participatesInComparisons": 398,
+      "uniqueComparisonsEnabled": 115,
       "bestPriceCount": 205
     },
     {
@@ -162,7 +162,7 @@
       "type": "retailer",
       "merchantGroup": "diamondsportgear",
       "totalGear": 923,
-      "inStockGear": 831,
+      "inStockGear": 830,
       "participatesInComparisons": 378,
       "uniqueComparisonsEnabled": 119,
       "bestPriceCount": 75
@@ -252,10 +252,10 @@
       "type": "retailer",
       "merchantGroup": "cyclonetaylor-ca",
       "totalGear": 289,
-      "inStockGear": 155,
-      "participatesInComparisons": 96,
-      "uniqueComparisonsEnabled": 34,
-      "bestPriceCount": 37
+      "inStockGear": 153,
+      "participatesInComparisons": 95,
+      "uniqueComparisonsEnabled": 33,
+      "bestPriceCount": 36
     },
     {
       "storeId": "27baseball",
@@ -387,7 +387,7 @@
       "type": "brand",
       "merchantGroup": "amer-sports-official",
       "totalGear": 188,
-      "inStockGear": 138,
+      "inStockGear": 137,
       "participatesInComparisons": 113,
       "uniqueComparisonsEnabled": 19,
       "bestPriceCount": 15
@@ -433,8 +433,8 @@
       "merchantGroup": "sourceforsports-group",
       "totalGear": 267,
       "inStockGear": 115,
-      "participatesInComparisons": 66,
-      "uniqueComparisonsEnabled": 29,
+      "participatesInComparisons": 65,
+      "uniqueComparisonsEnabled": 28,
       "bestPriceCount": 10
     },
     {
@@ -753,21 +753,6 @@
       "bestPriceCount": 1
     },
     {
-      "storeId": "topbeisbol-es",
-      "storeName": "Top Beisbol",
-      "domain": "topbeisbol.com",
-      "country": "ES",
-      "zone": "eu",
-      "currency": "EUR",
-      "type": "retailer",
-      "merchantGroup": "topbeisbol-es",
-      "totalGear": 9,
-      "inStockGear": 9,
-      "participatesInComparisons": 5,
-      "uniqueComparisonsEnabled": 1,
-      "bestPriceCount": 1
-    },
-    {
       "storeId": "cmdsports-au",
       "storeName": "CMD Sports",
       "domain": "cmdsports.com.au",
@@ -858,18 +843,18 @@
       "bestPriceCount": 0
     },
     {
-      "storeId": "tinino-es",
-      "storeName": "Tinino Baseball",
-      "domain": "tinino.es",
+      "storeId": "topbeisbol-es",
+      "storeName": "Top Beisbol",
+      "domain": "topbeisbol.com",
       "country": "ES",
       "zone": "eu",
       "currency": "EUR",
       "type": "retailer",
-      "merchantGroup": "tinino-es",
-      "totalGear": 53,
-      "inStockGear": 53,
+      "merchantGroup": "topbeisbol-es",
+      "totalGear": 9,
+      "inStockGear": 9,
       "participatesInComparisons": 4,
-      "uniqueComparisonsEnabled": 4,
+      "uniqueComparisonsEnabled": 0,
       "bestPriceCount": 0
     },
     {
@@ -898,6 +883,21 @@
       "merchantGroup": "batkingeurope",
       "totalGear": 62,
       "inStockGear": 34,
+      "participatesInComparisons": 3,
+      "uniqueComparisonsEnabled": 3,
+      "bestPriceCount": 0
+    },
+    {
+      "storeId": "tinino-es",
+      "storeName": "Tinino Baseball",
+      "domain": "tinino.es",
+      "country": "ES",
+      "zone": "eu",
+      "currency": "EUR",
+      "type": "retailer",
+      "merchantGroup": "tinino-es",
+      "totalGear": 52,
+      "inStockGear": 52,
       "participatesInComparisons": 3,
       "uniqueComparisonsEnabled": 3,
       "bestPriceCount": 0

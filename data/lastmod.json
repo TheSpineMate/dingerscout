@@ -1,6 +1,6 @@
 {
   "/": {
-    "hash": "442f4a38c7424a6def6a",
+    "hash": "38f4e9952ea8029f19fb",
     "date": "2026-12-24"
   },
   "/bbcor-bats/": {
@@ -12,7 +12,7 @@
     "date": "2026-12-24"
   },
   "/usa-bats/": {
-    "hash": "74a0a1cc8d4dd39e27fc",
+    "hash": "1fa7e7f23739bba11537",
     "date": "2026-12-24"
   },
   "/fastpitch-bats/": {
@@ -20,7 +20,7 @@
     "date": "2026-12-24"
   },
   "/fielding-gloves/": {
-    "hash": "0f966704c7b5abf9cc71",
+    "hash": "319bcb76d614f00ac506",
     "date": "2026-12-24"
   },
   "/bbcor-bats/31-inch/": {
@@ -88,7 +88,7 @@
     "date": "2026-12-24"
   },
   "/usa-bats/wood-bats/": {
-    "hash": "26c51c07acbbe470f719",
+    "hash": "123a6972a3e303824c21",
     "date": "2026-12-24"
   },
   "/usa-bats/usa-youth-bats/": {
@@ -112,23 +112,23 @@
     "date": "2026-12-23"
   },
   "/usa-bats/30-inch/": {
-    "hash": "1b03cc44366f6e4cec66",
+    "hash": "6531e10c75c2d53d938a",
     "date": "2026-12-24"
   },
   "/usa-bats/32-inch/": {
-    "hash": "1591bfd5fec52442b89d",
+    "hash": "56a7d083ea33f433f1f2",
     "date": "2026-12-24"
   },
   "/usa-bats/33-inch/": {
-    "hash": "ca24129c8007f55db298",
+    "hash": "c4bd6e35829b0ee51bcc",
     "date": "2026-12-24"
   },
   "/usa-bats/34-inch/": {
-    "hash": "d062cecaf10494e392e6",
+    "hash": "1b623892201cad096853",
     "date": "2026-12-24"
   },
   "/usa-bats/under-150/": {
-    "hash": "d60875821de09f60c33a",
+    "hash": "4ec96cc06f599013a4d7",
     "date": "2026-12-24"
   },
   "/fastpitch-bats/drop-10/": {
@@ -148,7 +148,7 @@
     "date": "2026-12-23"
   },
   "/fastpitch-bats/31-inch/": {
-    "hash": "efeaae5fa8be1b1cf54b",
+    "hash": "6d1912fafb18e8624246",
     "date": "2026-12-24"
   },
   "/fastpitch-bats/32-inch/": {
@@ -180,7 +180,7 @@
     "date": "2026-12-24"
   },
   "/fielding-gloves/infield/": {
-    "hash": "fb87949bea80b1bbbc74",
+    "hash": "5eec4e3cd9832ee8a1f8",
     "date": "2026-12-24"
   },
   "/fielding-gloves/outfield/": {
@@ -196,7 +196,7 @@
     "date": "2026-12-23"
   },
   "/fielding-gloves/11-5-inch/": {
-    "hash": "8d7d7a486806356ae349",
+    "hash": "7191694cffad854b9a14",
     "date": "2026-12-24"
   },
   "/fielding-gloves/11-75-inch/": {
@@ -216,15 +216,15 @@
     "date": "2026-12-24"
   },
   "/fielding-gloves/youth/": {
-    "hash": "f018a3c4c2e32d0d21c8",
+    "hash": "dd6bd1c65a4d45799279",
     "date": "2026-12-24"
   },
   "/fielding-gloves/under-150/": {
-    "hash": "f1537cca47e40dd4fb0f",
+    "hash": "62c2d2c4ed9e17d6662e",
     "date": "2026-12-24"
   },
   "/fielding-gloves/under-250/": {
-    "hash": "8529351ea65ba2e8b3fd",
+    "hash": "c658605f32e2535b1a0a",
     "date": "2026-12-24"
   },
   "/bbcor-bats/rawlings/": {
@@ -348,7 +348,7 @@
     "date": "2026-12-23"
   },
   "/fielding-gloves/marucci/": {
-    "hash": "a7102ffda99ff94d7128",
+    "hash": "9fc571aa1de5370e54d0",
     "date": "2026-12-24"
   },
   "/usssa-bats/victus/": {
@@ -392,15 +392,15 @@
     "date": "2026-12-13"
   },
   "/brands/": {
-    "hash": "203646ffb74b9952cf7b",
+    "hash": "eaf73f2d7456072af2b7",
     "date": "2026-12-24"
   },
   "/brands/rawlings/": {
-    "hash": "0faf0480613dcb986a2c",
+    "hash": "5e0bf1139d2c26b2dc0e",
     "date": "2026-12-24"
   },
   "/brands/wilson/": {
-    "hash": "4443b6d312bb7e777319",
+    "hash": "a0865c78cec858e5f408",
     "date": "2026-12-24"
   },
   "/brands/easton/": {
@@ -412,7 +412,7 @@
     "date": "2026-12-24"
   },
   "/brands/marucci/": {
-    "hash": "ffc9407c6ecc48799aef",
+    "hash": "2b659a1860988efd8a12",
     "date": "2026-12-24"
   },
   "/brands/louisville-slugger/": {
@@ -432,7 +432,7 @@
     "date": "2026-12-23"
   },
   "/brands/kr3/": {
-    "hash": "4f9a7b2ae6f9cc92ae9f",
+    "hash": "74ee17b56e33b808aa0e",
     "date": "2026-12-24"
   },
   "/brands/warstic/": {
@@ -2799,10 +2799,6 @@
     "hash": "05d2c37f286467d1803f",
     "date": "2026-12-13"
   },
-  "/p/rawlings-select-pro-lite-series-fernando-tatis-jr-11-youth-baseball-glove-20-9ytx/": {
-    "hash": "334caba5367dc2df607d",
-    "date": "2026-12-13"
-  },
   "/p/rawlings-renegade-13-softball-glove-3kt8/": {
     "hash": "f03504cb1c4af2b609e6",
     "date": "2026-12-13"
@@ -3304,7 +3300,7 @@
     "date": "2026-12-13"
   },
   "/p/kr3-maple-magnum-c271-vzkd/": {
-    "hash": "2521826c47b8b04e2715",
+    "hash": "aa37fa44ff702759fe39",
     "date": "2026-12-24"
   },
   "/p/rawlings-liberty-advanced-33-softball-catchers-mitt-glove-rlacm33fp-24gw-elps/": {
@@ -4246,10 +4242,6 @@
   "/p/rawlings-sure-catch-10-jacob-degrom-youth-baseball-glove-sc100jd-ksjb/": {
     "hash": "0d1c5c57e9d62d5391b9",
     "date": "2026-12-18"
-  },
-  "/p/rawlings-pl115bnc-players-series-baseball-softball-glove-11-5-inch-skwj/": {
-    "hash": "ea8703b5147e194f042d",
-    "date": "2026-12-13"
   },
   "/p/mizuno-prospect-gpp1100y3-11-in-youth-baseball-glove-qn3p/": {
     "hash": "a60bdf17c0d216475562",
@@ -5412,8 +5404,8 @@
     "date": "2026-12-23"
   },
   "/p/2027-wilson-a700-12-utility-baseball-glove-xgnl/": {
-    "hash": "a811728d639c7f97c981",
-    "date": "2026-12-23"
+    "hash": "f37d851d69848ea8b89a",
+    "date": "2026-12-24"
   },
   "/p/2027-wilson-a700-12-5-outfield-baseball-glove-bwkc/": {
     "hash": "52d6995842bc9486de2f",
@@ -5532,7 +5524,7 @@
     "date": "2026-12-13"
   },
   "/p/kr3-maple-crossover-bbp-dfhl/": {
-    "hash": "20475e4454f4ccd2a2e0",
+    "hash": "9a4543cde087c1b55223",
     "date": "2026-12-24"
   },
   "/p/easton-professional-collection-11-5-fastpitch-infield-glove-1pdg/": {
@@ -6016,8 +6008,8 @@
     "date": "2026-12-13"
   },
   "/p/2025-marucci-asura-11-usssa-usa-fastpitch-softball-bat-mfpas11-11-p06i/": {
-    "hash": "f283e4ef89f280b52599",
-    "date": "2026-12-23"
+    "hash": "e1df8646461131ab5ee4",
+    "date": "2026-12-24"
   },
   "/p/easton-professional-collection-color-splash-12-fastpitch-softball-glove-h6tk/": {
     "hash": "be8b0c09436ef4884a4c",
@@ -8532,20 +8524,20 @@
     "date": "2026-12-24"
   },
   "/guides/bbcor-vs-usssa-vs-usa-baseball-bat-rules-guide/": {
-    "hash": "66b2b67f33233329418d",
+    "hash": "1f5d36266edebfa4b679",
     "date": "2026-12-24"
   },
   "/guides/baseball-and-fastpitch-bat-length-drop-sizing-guide/": {
-    "hash": "a39365dd6e391c7148d6",
+    "hash": "6348db92d045b2e4ed34",
     "date": "2026-12-24"
   },
   "/guides/baseball-and-softball-fielding-glove-size-web-guide/": {
-    "hash": "fbb0708a8fcb773e87fc",
+    "hash": "8d7b9378a3df60c3c63d",
     "date": "2026-12-24"
   },
   "/stores/": {
-    "hash": "141452893e53f0ebd597",
-    "date": "2026-12-23"
+    "hash": "d532670af61407a9929f",
+    "date": "2026-12-24"
   },
   "/about/": {
     "hash": "968bdb247074b30cbbee",
