@@ -1,6 +1,6 @@
 {
   "/": {
-    "hash": "a344e7be25ab182335ee",
+    "hash": "b72b7af7fade31be79bc",
     "date": "2026-12-25"
   },
   "/bbcor-bats/": {
@@ -12,7 +12,7 @@
     "date": "2026-12-25"
   },
   "/usa-bats/": {
-    "hash": "d501a51113fb3af23201",
+    "hash": "213123b32c147bfed6ab",
     "date": "2026-12-25"
   },
   "/fastpitch-bats/": {
@@ -92,8 +92,8 @@
     "date": "2026-12-25"
   },
   "/usa-bats/usa-youth-bats/": {
-    "hash": "ea66cf07cf37aa7bba6b",
-    "date": "2026-12-24"
+    "hash": "483cde9ce99ab65de9d6",
+    "date": "2026-12-25"
   },
   "/usa-bats/drop-10/": {
     "hash": "d77f2a9c8159f8ca0b31",
@@ -104,8 +104,8 @@
     "date": "2026-12-24"
   },
   "/usa-bats/drop-8/": {
-    "hash": "10d1d5ba145374115755",
-    "date": "2026-12-23"
+    "hash": "dd9282536ae1f5fd8c93",
+    "date": "2026-12-25"
   },
   "/usa-bats/drop-5/": {
     "hash": "3053f1143992422db756",
@@ -116,7 +116,7 @@
     "date": "2026-12-25"
   },
   "/usa-bats/32-inch/": {
-    "hash": "dea5cd8b8f84e7614808",
+    "hash": "eae45b4bc8c59bdf578d",
     "date": "2026-12-25"
   },
   "/usa-bats/33-inch/": {
@@ -156,7 +156,7 @@
     "date": "2026-12-25"
   },
   "/fastpitch-bats/33-inch/": {
-    "hash": "7aca0c6cd26c03d20fa5",
+    "hash": "4332df4f358bfeca4363",
     "date": "2026-12-25"
   },
   "/fastpitch-bats/34-inch/": {
@@ -368,8 +368,8 @@
     "date": "2026-12-24"
   },
   "/usa-bats/warstic/": {
-    "hash": "677914eea5fd7df55f61",
-    "date": "2026-12-21"
+    "hash": "c0801003d39c20657d01",
+    "date": "2026-12-25"
   },
   "/usa-bats/b45/": {
     "hash": "ac71aa9df3ff1c7e14dc",
@@ -392,7 +392,7 @@
     "date": "2026-12-13"
   },
   "/brands/": {
-    "hash": "a3e1adf30deb4478b4b2",
+    "hash": "2745d4b5716623cde464",
     "date": "2026-12-25"
   },
   "/brands/rawlings/": {
@@ -436,8 +436,8 @@
     "date": "2026-12-25"
   },
   "/brands/warstic/": {
-    "hash": "49da29317f45306f6dc6",
-    "date": "2026-12-22"
+    "hash": "e9fc095a4126e282b91e",
+    "date": "2026-12-25"
   },
   "/brands/combat/": {
     "hash": "38241844f43bb613904f",
@@ -3348,8 +3348,8 @@
     "date": "2026-12-24"
   },
   "/p/2025-marucci-asura-10-usssa-usa-fastpitch-softball-bat-mfpas10-10-mvbt/": {
-    "hash": "2e8a4618136759b0ed32",
-    "date": "2026-12-18"
+    "hash": "3f55e41859aa300546e5",
+    "date": "2026-12-25"
   },
   "/p/2024-easton-rope-bbcor-baseball-bat-ebb4rpe3-3-6aa1/": {
     "hash": "23a47769c2c9d2a95915",
@@ -6155,10 +6155,6 @@
     "hash": "de6293cfb8dcd2b70c97",
     "date": "2026-12-13"
   },
-  "/p/2025-warstic-bonesaber-hybrid-metal-usa-baseball-bat-8-8-fxx0/": {
-    "hash": "bc599f134fcd544270c9",
-    "date": "2026-12-18"
-  },
   "/p/rawlings-nxt-series-contour-fit-12-5-outfield-baseball-glove-1x3e/": {
     "hash": "e294dba6e380ab24927b",
     "date": "2026-12-13"
@@ -8520,19 +8516,19 @@
     "date": "2026-12-25"
   },
   "/guides/bbcor-vs-usssa-vs-usa-baseball-bat-rules-guide/": {
-    "hash": "05e5b573962f76a8de73",
+    "hash": "422790993ae61143b569",
     "date": "2026-12-25"
   },
   "/guides/baseball-and-fastpitch-bat-length-drop-sizing-guide/": {
-    "hash": "7f068e4de457223ceaa1",
+    "hash": "b824e63aebaca311fa4a",
     "date": "2026-12-25"
   },
   "/guides/baseball-and-softball-fielding-glove-size-web-guide/": {
-    "hash": "3640afc53ad4d69a0e66",
+    "hash": "c6791150683aef77b099",
     "date": "2026-12-25"
   },
   "/stores/": {
-    "hash": "e9c2657edd22b5722d00",
+    "hash": "7c0c6f2ae9e6e10db10d",
     "date": "2026-12-25"
   },
   "/about/": {

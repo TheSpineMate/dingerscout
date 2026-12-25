@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T11:48:57.424Z",
-  "totalComparedModels": 1989,
+  "generatedAt": "2026-12-25T16:51:43.778Z",
+  "totalComparedModels": 1988,
   "stores": [
     {
       "storeId": "sourceforsports-ca",
@@ -57,10 +57,10 @@
       "type": "retailer",
       "merchantGroup": "smashit-anarchy-group",
       "totalGear": 1917,
-      "inStockGear": 781,
-      "participatesInComparisons": 334,
-      "uniqueComparisonsEnabled": 125,
-      "bestPriceCount": 134
+      "inStockGear": 780,
+      "participatesInComparisons": 333,
+      "uniqueComparisonsEnabled": 124,
+      "bestPriceCount": 133
     },
     {
       "storeId": "homerunsports",
@@ -603,21 +603,6 @@
       "bestPriceCount": 2
     },
     {
-      "storeId": "warstic",
-      "storeName": "Warstic Official",
-      "domain": "warstic.com",
-      "country": "US",
-      "zone": "us",
-      "currency": "USD",
-      "type": "brand",
-      "merchantGroup": "warstic",
-      "totalGear": 194,
-      "inStockGear": 111,
-      "participatesInComparisons": 5,
-      "uniqueComparisonsEnabled": 4,
-      "bestPriceCount": 2
-    },
-    {
       "storeId": "diamondone-au",
       "storeName": "Diamond One",
       "domain": "diamondone.com.au",
@@ -630,6 +615,21 @@
       "inStockGear": 27,
       "participatesInComparisons": 5,
       "uniqueComparisonsEnabled": 2,
+      "bestPriceCount": 2
+    },
+    {
+      "storeId": "warstic",
+      "storeName": "Warstic Official",
+      "domain": "warstic.com",
+      "country": "US",
+      "zone": "us",
+      "currency": "USD",
+      "type": "brand",
+      "merchantGroup": "warstic",
+      "totalGear": 194,
+      "inStockGear": 111,
+      "participatesInComparisons": 4,
+      "uniqueComparisonsEnabled": 3,
       "bestPriceCount": 2
     },
     {
