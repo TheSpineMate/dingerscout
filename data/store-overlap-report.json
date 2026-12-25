@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T21:31:36.564Z",
-  "totalComparedModels": 1990,
+  "generatedAt": "2026-12-25T04:51:16.756Z",
+  "totalComparedModels": 1989,
   "stores": [
     {
       "storeId": "sourceforsports-ca",
@@ -60,7 +60,7 @@
       "inStockGear": 781,
       "participatesInComparisons": 334,
       "uniqueComparisonsEnabled": 125,
-      "bestPriceCount": 135
+      "bestPriceCount": 134
     },
     {
       "storeId": "homerunsports",
@@ -75,7 +75,7 @@
       "inStockGear": 448,
       "participatesInComparisons": 172,
       "uniqueComparisonsEnabled": 48,
-      "bestPriceCount": 129
+      "bestPriceCount": 128
     },
     {
       "storeId": "cheapbats",
@@ -131,11 +131,11 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "unitedsport-ca",
-      "totalGear": 442,
-      "inStockGear": 439,
+      "totalGear": 439,
+      "inStockGear": 436,
       "participatesInComparisons": 172,
       "uniqueComparisonsEnabled": 86,
-      "bestPriceCount": 85
+      "bestPriceCount": 89
     },
     {
       "storeId": "mvpathleticsupplies",
@@ -195,7 +195,7 @@
       "inStockGear": 838,
       "participatesInComparisons": 237,
       "uniqueComparisonsEnabled": 62,
-      "bestPriceCount": 56
+      "bestPriceCount": 55
     },
     {
       "storeId": "lesandlot",
@@ -206,8 +206,8 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "lesandlot",
-      "totalGear": 370,
-      "inStockGear": 370,
+      "totalGear": 372,
+      "inStockGear": 372,
       "participatesInComparisons": 140,
       "uniqueComparisonsEnabled": 46,
       "bestPriceCount": 55
@@ -225,7 +225,7 @@
       "inStockGear": 644,
       "participatesInComparisons": 179,
       "uniqueComparisonsEnabled": 72,
-      "bestPriceCount": 48
+      "bestPriceCount": 47
     },
     {
       "storeId": "centretownsports",
@@ -282,10 +282,10 @@
       "type": "retailer",
       "merchantGroup": "baselinesports-ca",
       "totalGear": 323,
-      "inStockGear": 215,
-      "participatesInComparisons": 58,
-      "uniqueComparisonsEnabled": 22,
-      "bestPriceCount": 35
+      "inStockGear": 214,
+      "participatesInComparisons": 57,
+      "uniqueComparisonsEnabled": 21,
+      "bestPriceCount": 34
     },
     {
       "storeId": "bigleaguesports-ca",
@@ -328,8 +328,8 @@
       "merchantGroup": "ausport-au",
       "totalGear": 787,
       "inStockGear": 284,
-      "participatesInComparisons": 112,
-      "uniqueComparisonsEnabled": 46,
+      "participatesInComparisons": 111,
+      "uniqueComparisonsEnabled": 45,
       "bestPriceCount": 28
     },
     {
