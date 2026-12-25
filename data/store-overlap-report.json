@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T04:51:16.756Z",
+  "generatedAt": "2026-12-25T11:48:57.424Z",
   "totalComparedModels": 1989,
   "stores": [
     {
@@ -131,8 +131,8 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "unitedsport-ca",
-      "totalGear": 439,
-      "inStockGear": 436,
+      "totalGear": 438,
+      "inStockGear": 435,
       "participatesInComparisons": 172,
       "uniqueComparisonsEnabled": 86,
       "bestPriceCount": 89
@@ -192,7 +192,7 @@
       "type": "retailer",
       "merchantGroup": "spcsports",
       "totalGear": 1547,
-      "inStockGear": 838,
+      "inStockGear": 837,
       "participatesInComparisons": 237,
       "uniqueComparisonsEnabled": 62,
       "bestPriceCount": 55

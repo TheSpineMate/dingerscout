@@ -1,6 +1,6 @@
 {
   "/": {
-    "hash": "340ae8aef47308ecbc59",
+    "hash": "a344e7be25ab182335ee",
     "date": "2026-12-25"
   },
   "/bbcor-bats/": {
@@ -8,7 +8,7 @@
     "date": "2026-12-24"
   },
   "/usssa-bats/": {
-    "hash": "a035aba1c5170aa11bf2",
+    "hash": "2a313110587610564879",
     "date": "2026-12-25"
   },
   "/usa-bats/": {
@@ -16,11 +16,11 @@
     "date": "2026-12-25"
   },
   "/fastpitch-bats/": {
-    "hash": "3b3a635ce00e9dcb79bd",
+    "hash": "5a81812f4390074c9b56",
     "date": "2026-12-25"
   },
   "/fielding-gloves/": {
-    "hash": "7abd304f4b9ad8297f45",
+    "hash": "898283ad2e4c20095c79",
     "date": "2026-12-25"
   },
   "/bbcor-bats/31-inch/": {
@@ -32,8 +32,8 @@
     "date": "2026-12-24"
   },
   "/bbcor-bats/33-inch/": {
-    "hash": "6514426d3050901d6f1a",
-    "date": "2026-12-24"
+    "hash": "6337ad044ed99a97128f",
+    "date": "2026-12-25"
   },
   "/bbcor-bats/34-inch/": {
     "hash": "18ce42af5488902cefca",
@@ -72,7 +72,7 @@
     "date": "2026-12-25"
   },
   "/usssa-bats/31-inch/": {
-    "hash": "23ab5408e0f81c308530",
+    "hash": "26005a7a0b4bb55aeff5",
     "date": "2026-12-25"
   },
   "/usssa-bats/32-inch/": {
@@ -112,8 +112,8 @@
     "date": "2026-12-23"
   },
   "/usa-bats/30-inch/": {
-    "hash": "ee920b90002c0139b218",
-    "date": "2026-12-24"
+    "hash": "20275c6ee7f0ce92bce7",
+    "date": "2026-12-25"
   },
   "/usa-bats/32-inch/": {
     "hash": "dea5cd8b8f84e7614808",
@@ -136,7 +136,7 @@
     "date": "2026-12-25"
   },
   "/fastpitch-bats/drop-11/": {
-    "hash": "2f7ea139778e7d6786d3",
+    "hash": "ea92504496c10f3f9111",
     "date": "2026-12-25"
   },
   "/fastpitch-bats/drop-9/": {
@@ -156,7 +156,7 @@
     "date": "2026-12-25"
   },
   "/fastpitch-bats/33-inch/": {
-    "hash": "d26992bbbbcfb2d9dcf9",
+    "hash": "7aca0c6cd26c03d20fa5",
     "date": "2026-12-25"
   },
   "/fastpitch-bats/34-inch/": {
@@ -168,11 +168,11 @@
     "date": "2026-12-25"
   },
   "/fastpitch-bats/under-250/": {
-    "hash": "95bd89af8cd09dea0a7e",
+    "hash": "abf7e291b552b9dd565b",
     "date": "2026-12-25"
   },
   "/fastpitch-bats/under-350/": {
-    "hash": "6fd08e23ec8159f299cc",
+    "hash": "79edf5a141901554faa9",
     "date": "2026-12-25"
   },
   "/fielding-gloves/left-hand-throw/": {
@@ -180,7 +180,7 @@
     "date": "2026-12-25"
   },
   "/fielding-gloves/infield/": {
-    "hash": "bf21674c500edcc2bd24",
+    "hash": "c898020483ab454e50f8",
     "date": "2026-12-25"
   },
   "/fielding-gloves/outfield/": {
@@ -196,7 +196,7 @@
     "date": "2026-12-24"
   },
   "/fielding-gloves/11-5-inch/": {
-    "hash": "62b98bdec5f45193c6bf",
+    "hash": "f95116c740b5446fe5be",
     "date": "2026-12-25"
   },
   "/fielding-gloves/11-75-inch/": {
@@ -284,7 +284,7 @@
     "date": "2026-12-24"
   },
   "/fastpitch-bats/demarini/": {
-    "hash": "78414b0946d4b9b95779",
+    "hash": "12f8a45293bbc2224c4e",
     "date": "2026-12-25"
   },
   "/fielding-gloves/mizuno/": {
@@ -392,11 +392,11 @@
     "date": "2026-12-13"
   },
   "/brands/": {
-    "hash": "119c995171d2c1a663c0",
+    "hash": "a3e1adf30deb4478b4b2",
     "date": "2026-12-25"
   },
   "/brands/rawlings/": {
-    "hash": "b4565a2d1c3cc38058ce",
+    "hash": "c1b0eb06853bab6399e0",
     "date": "2026-12-25"
   },
   "/brands/wilson/": {
@@ -420,7 +420,7 @@
     "date": "2026-12-24"
   },
   "/brands/demarini/": {
-    "hash": "42d4f804f8388061700e",
+    "hash": "5975b30796190275c28d",
     "date": "2026-12-25"
   },
   "/brands/victus/": {
@@ -439,13 +439,13 @@
     "hash": "49da29317f45306f6dc6",
     "date": "2026-12-22"
   },
+  "/brands/combat/": {
+    "hash": "38241844f43bb613904f",
+    "date": "2026-12-25"
+  },
   "/brands/b45/": {
     "hash": "c84b4a9c2956278028d3",
     "date": "2026-12-23"
-  },
-  "/brands/combat/": {
-    "hash": "43ad0918a2be642628df",
-    "date": "2026-12-24"
   },
   "/brands/axe-bat/": {
     "hash": "707dd9ff17a10f5a68b6",
@@ -7448,8 +7448,8 @@
     "date": "2026-12-24"
   },
   "/p/2027-demarini-velvet-thunder-d38-bbcor-baseball-bat-3-typj/": {
-    "hash": "a36b18f5cc3318768241",
-    "date": "2026-12-23"
+    "hash": "2ba5001d4bd2d97d24ab",
+    "date": "2026-12-25"
   },
   "/p/all-star-all-star-s7-elite-34-inch-adult-catchers-mitt-wo7s/": {
     "hash": "a21f12fa5fdf029017a3",
@@ -8516,19 +8516,19 @@
     "date": "2026-12-24"
   },
   "/guides/": {
-    "hash": "5a655f30f7a499dc85fc",
+    "hash": "9d3e6794d6675350435c",
     "date": "2026-12-25"
   },
   "/guides/bbcor-vs-usssa-vs-usa-baseball-bat-rules-guide/": {
-    "hash": "c4c669fcaddbee9e7949",
+    "hash": "05e5b573962f76a8de73",
     "date": "2026-12-25"
   },
   "/guides/baseball-and-fastpitch-bat-length-drop-sizing-guide/": {
-    "hash": "af12429931213405d69d",
+    "hash": "7f068e4de457223ceaa1",
     "date": "2026-12-25"
   },
   "/guides/baseball-and-softball-fielding-glove-size-web-guide/": {
-    "hash": "474a9fe08c5945a2306d",
+    "hash": "3640afc53ad4d69a0e66",
     "date": "2026-12-25"
   },
   "/stores/": {
