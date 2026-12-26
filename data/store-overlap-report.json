@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:36:25.412Z",
+  "generatedAt": "2026-12-26T04:51:25.083Z",
   "totalComparedModels": 1985,
   "stores": [
     {
@@ -192,8 +192,8 @@
       "type": "retailer",
       "merchantGroup": "spcsports",
       "totalGear": 1547,
-      "inStockGear": 836,
-      "participatesInComparisons": 237,
+      "inStockGear": 835,
+      "participatesInComparisons": 236,
       "uniqueComparisonsEnabled": 62,
       "bestPriceCount": 55
     },
@@ -210,7 +210,7 @@
       "inStockGear": 369,
       "participatesInComparisons": 143,
       "uniqueComparisonsEnabled": 44,
-      "bestPriceCount": 53
+      "bestPriceCount": 54
     },
     {
       "storeId": "baseballexpress",
@@ -311,11 +311,11 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "hitafterhit",
-      "totalGear": 1209,
+      "totalGear": 1210,
       "inStockGear": 1020,
-      "participatesInComparisons": 348,
+      "participatesInComparisons": 349,
       "uniqueComparisonsEnabled": 110,
-      "bestPriceCount": 30
+      "bestPriceCount": 29
     },
     {
       "storeId": "ausport-au",
