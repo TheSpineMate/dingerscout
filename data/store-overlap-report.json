@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T04:51:25.083Z",
+  "generatedAt": "2026-12-26T11:17:28.299Z",
   "totalComparedModels": 1985,
   "stores": [
     {
@@ -311,9 +311,9 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "hitafterhit",
-      "totalGear": 1210,
-      "inStockGear": 1020,
-      "participatesInComparisons": 349,
+      "totalGear": 1212,
+      "inStockGear": 1021,
+      "participatesInComparisons": 351,
       "uniqueComparisonsEnabled": 110,
       "bestPriceCount": 29
     },
@@ -731,8 +731,8 @@
       "currency": "USD",
       "type": "brand",
       "merchantGroup": "birdmanbats",
-      "totalGear": 54,
-      "inStockGear": 51,
+      "totalGear": 55,
+      "inStockGear": 52,
       "participatesInComparisons": 5,
       "uniqueComparisonsEnabled": 5,
       "bestPriceCount": 1
@@ -896,8 +896,8 @@
       "currency": "EUR",
       "type": "retailer",
       "merchantGroup": "tinino-es",
-      "totalGear": 52,
-      "inStockGear": 52,
+      "totalGear": 53,
+      "inStockGear": 53,
       "participatesInComparisons": 3,
       "uniqueComparisonsEnabled": 3,
       "bestPriceCount": 0
