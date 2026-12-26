@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T16:50:59.071Z",
-  "totalComparedModels": 1984,
+  "generatedAt": "2026-12-26T20:27:16.200Z",
+  "totalComparedModels": 1983,
   "stores": [
     {
       "storeId": "sourceforsports-ca",
@@ -102,9 +102,9 @@
       "type": "retailer",
       "merchantGroup": "sportsexcellence-group",
       "totalGear": 1593,
-      "inStockGear": 780,
+      "inStockGear": 778,
       "participatesInComparisons": 295,
-      "uniqueComparisonsEnabled": 97,
+      "uniqueComparisonsEnabled": 96,
       "bestPriceCount": 108
     },
     {
@@ -131,8 +131,8 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "unitedsport-ca",
-      "totalGear": 438,
-      "inStockGear": 435,
+      "totalGear": 436,
+      "inStockGear": 433,
       "participatesInComparisons": 172,
       "uniqueComparisonsEnabled": 86,
       "bestPriceCount": 88
@@ -164,7 +164,7 @@
       "totalGear": 891,
       "inStockGear": 829,
       "participatesInComparisons": 378,
-      "uniqueComparisonsEnabled": 119,
+      "uniqueComparisonsEnabled": 118,
       "bestPriceCount": 78
     },
     {
@@ -207,8 +207,8 @@
       "type": "retailer",
       "merchantGroup": "spcsports",
       "totalGear": 1547,
-      "inStockGear": 835,
-      "participatesInComparisons": 236,
+      "inStockGear": 836,
+      "participatesInComparisons": 237,
       "uniqueComparisonsEnabled": 62,
       "bestPriceCount": 55
     },
@@ -266,8 +266,8 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "27baseball",
-      "totalGear": 297,
-      "inStockGear": 297,
+      "totalGear": 298,
+      "inStockGear": 298,
       "participatesInComparisons": 110,
       "uniqueComparisonsEnabled": 61,
       "bestPriceCount": 34
@@ -296,11 +296,11 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "sportsexcellence-group",
-      "totalGear": 236,
-      "inStockGear": 233,
-      "participatesInComparisons": 105,
-      "uniqueComparisonsEnabled": 36,
-      "bestPriceCount": 31
+      "totalGear": 234,
+      "inStockGear": 231,
+      "participatesInComparisons": 104,
+      "uniqueComparisonsEnabled": 35,
+      "bestPriceCount": 30
     },
     {
       "storeId": "hitafterhit",
@@ -311,9 +311,9 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "hitafterhit",
-      "totalGear": 1214,
-      "inStockGear": 1023,
-      "participatesInComparisons": 353,
+      "totalGear": 1216,
+      "inStockGear": 1025,
+      "participatesInComparisons": 354,
       "uniqueComparisonsEnabled": 110,
       "bestPriceCount": 28
     },
@@ -738,21 +738,6 @@
       "bestPriceCount": 1
     },
     {
-      "storeId": "cmdsports-au",
-      "storeName": "CMD Sports",
-      "domain": "cmdsports.com.au",
-      "country": "AU",
-      "zone": "au",
-      "currency": "AUD",
-      "type": "retailer",
-      "merchantGroup": "cmdsports-au",
-      "totalGear": 83,
-      "inStockGear": 71,
-      "participatesInComparisons": 4,
-      "uniqueComparisonsEnabled": 2,
-      "bestPriceCount": 1
-    },
-    {
       "storeId": "axebat",
       "storeName": "Axe Bat Official",
       "domain": "axebat.com",
@@ -765,6 +750,21 @@
       "inStockGear": 32,
       "participatesInComparisons": 3,
       "uniqueComparisonsEnabled": 3,
+      "bestPriceCount": 1
+    },
+    {
+      "storeId": "cmdsports-au",
+      "storeName": "CMD Sports",
+      "domain": "cmdsports.com.au",
+      "country": "AU",
+      "zone": "au",
+      "currency": "AUD",
+      "type": "retailer",
+      "merchantGroup": "cmdsports-au",
+      "totalGear": 83,
+      "inStockGear": 71,
+      "participatesInComparisons": 3,
+      "uniqueComparisonsEnabled": 1,
       "bestPriceCount": 1
     },
     {

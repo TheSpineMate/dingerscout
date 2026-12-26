@@ -1,6 +1,6 @@
 {
   "floorDate": "2026-12-18",
-  "updatedAt": "2026-12-26T16:51:00.178Z",
+  "updatedAt": "2026-12-26T20:27:17.472Z",
   "products": {
     "2027-rawlings-icon-the-chosen-one-3-bbcor-baseball-bat-rbb7ione3-3-nzq0": [
       {
@@ -21997,7 +21997,7 @@
       },
       {
         "d": "2026-12-26",
-        "p": 49.95
+        "p": 54.95
       }
     ],
     "rawlings-sure-catch-youth-series-12-softball-glove-scsb12bmp-z6o4": [
@@ -54637,7 +54637,7 @@
       },
       {
         "d": "2026-12-26",
-        "p": 174.04
+        "p": 195.46
       }
     ],
     "rawlings-pro-preferred-mm13-maple-wood-bat-tjk6": [
@@ -410610,6 +410610,10 @@
       {
         "d": "2026-12-25",
         "p": 439.99
+      },
+      {
+        "d": "2026-12-26",
+        "p": 439.99
       }
     ],
     "rawlings-rev1x-11-1-2-infield-baseball-glove-revfl12g-emse": [
@@ -424800,6 +424804,18 @@
       {
         "d": "2026-12-26",
         "p": 502.67
+      }
+    ],
+    "eason-2027-cosmic-chili-peppers-11-usa-baseball-bat-11-em87": [
+      {
+        "d": "2026-12-26",
+        "p": 149.99
+      }
+    ],
+    "rawlings-heart-of-the-hide-11-5-inch-infield-glove-right-hand-throw-c62l": [
+      {
+        "d": "2026-12-26",
+        "p": 329.99
       }
     ]
   }
