@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T16:51:53.261Z",
+  "generatedAt": "2026-12-27T21:01:31.957Z",
   "totalComparedModels": 1982,
   "stores": [
     {
@@ -72,7 +72,7 @@
       "type": "retailer",
       "merchantGroup": "homerunsports",
       "totalGear": 739,
-      "inStockGear": 445,
+      "inStockGear": 446,
       "participatesInComparisons": 171,
       "uniqueComparisonsEnabled": 47,
       "bestPriceCount": 127
@@ -87,7 +87,7 @@
       "type": "retailer",
       "merchantGroup": "cheapbats",
       "totalGear": 1760,
-      "inStockGear": 1149,
+      "inStockGear": 1148,
       "participatesInComparisons": 340,
       "uniqueComparisonsEnabled": 124,
       "bestPriceCount": 110
@@ -195,7 +195,7 @@
       "inStockGear": 368,
       "participatesInComparisons": 143,
       "uniqueComparisonsEnabled": 44,
-      "bestPriceCount": 58
+      "bestPriceCount": 57
     },
     {
       "storeId": "spcsports",
@@ -267,7 +267,7 @@
       "type": "retailer",
       "merchantGroup": "baselinesports-ca",
       "totalGear": 324,
-      "inStockGear": 212,
+      "inStockGear": 211,
       "participatesInComparisons": 58,
       "uniqueComparisonsEnabled": 21,
       "bestPriceCount": 34
@@ -312,7 +312,7 @@
       "type": "retailer",
       "merchantGroup": "hitafterhit",
       "totalGear": 1216,
-      "inStockGear": 1021,
+      "inStockGear": 1022,
       "participatesInComparisons": 353,
       "uniqueComparisonsEnabled": 109,
       "bestPriceCount": 28
@@ -342,7 +342,7 @@
       "type": "retailer",
       "merchantGroup": "sportszonecanada",
       "totalGear": 395,
-      "inStockGear": 321,
+      "inStockGear": 319,
       "participatesInComparisons": 92,
       "uniqueComparisonsEnabled": 37,
       "bestPriceCount": 24
@@ -420,7 +420,7 @@
       "inStockGear": 81,
       "participatesInComparisons": 53,
       "uniqueComparisonsEnabled": 16,
-      "bestPriceCount": 12
+      "bestPriceCount": 13
     },
     {
       "storeId": "timeoutsports-ca",
@@ -432,8 +432,8 @@
       "type": "retailer",
       "merchantGroup": "sourceforsports-group",
       "totalGear": 267,
-      "inStockGear": 115,
-      "participatesInComparisons": 65,
+      "inStockGear": 116,
+      "participatesInComparisons": 66,
       "uniqueComparisonsEnabled": 27,
       "bestPriceCount": 10
     },
