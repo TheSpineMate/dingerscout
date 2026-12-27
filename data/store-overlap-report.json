@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T20:27:16.200Z",
-  "totalComparedModels": 1983,
+  "generatedAt": "2026-12-27T04:51:19.117Z",
+  "totalComparedModels": 1981,
   "stores": [
     {
       "storeId": "sourceforsports-ca",
@@ -28,7 +28,7 @@
       "merchantGroup": "headbangersports",
       "totalGear": 762,
       "inStockGear": 730,
-      "participatesInComparisons": 398,
+      "participatesInComparisons": 397,
       "uniqueComparisonsEnabled": 111,
       "bestPriceCount": 156
     },
@@ -43,9 +43,9 @@
       "merchantGroup": "bullpensports-ca",
       "totalGear": 748,
       "inStockGear": 717,
-      "participatesInComparisons": 335,
-      "uniqueComparisonsEnabled": 109,
-      "bestPriceCount": 137
+      "participatesInComparisons": 334,
+      "uniqueComparisonsEnabled": 108,
+      "bestPriceCount": 136
     },
     {
       "storeId": "smashitsports",
@@ -117,9 +117,9 @@
       "type": "retailer",
       "merchantGroup": "directsports",
       "totalGear": 795,
-      "inStockGear": 776,
-      "participatesInComparisons": 385,
-      "uniqueComparisonsEnabled": 103,
+      "inStockGear": 775,
+      "participatesInComparisons": 384,
+      "uniqueComparisonsEnabled": 102,
       "bestPriceCount": 105
     },
     {
@@ -135,7 +135,7 @@
       "inStockGear": 433,
       "participatesInComparisons": 172,
       "uniqueComparisonsEnabled": 86,
-      "bestPriceCount": 88
+      "bestPriceCount": 89
     },
     {
       "storeId": "mvpathleticsupplies",
@@ -176,8 +176,8 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "baseballbargains",
-      "totalGear": 713,
-      "inStockGear": 509,
+      "totalGear": 715,
+      "inStockGear": 511,
       "participatesInComparisons": 272,
       "uniqueComparisonsEnabled": 71,
       "bestPriceCount": 72
@@ -207,7 +207,7 @@
       "type": "retailer",
       "merchantGroup": "spcsports",
       "totalGear": 1547,
-      "inStockGear": 836,
+      "inStockGear": 835,
       "participatesInComparisons": 237,
       "uniqueComparisonsEnabled": 62,
       "bestPriceCount": 55
@@ -258,21 +258,6 @@
       "bestPriceCount": 36
     },
     {
-      "storeId": "27baseball",
-      "storeName": "27 Baseball",
-      "domain": "27baseball.com",
-      "country": "US",
-      "zone": "us",
-      "currency": "USD",
-      "type": "retailer",
-      "merchantGroup": "27baseball",
-      "totalGear": 298,
-      "inStockGear": 298,
-      "participatesInComparisons": 110,
-      "uniqueComparisonsEnabled": 61,
-      "bestPriceCount": 34
-    },
-    {
       "storeId": "baselinesports-ca",
       "storeName": "Baseline Sports",
       "domain": "baselinesports.ca",
@@ -282,10 +267,25 @@
       "type": "retailer",
       "merchantGroup": "baselinesports-ca",
       "totalGear": 324,
-      "inStockGear": 213,
+      "inStockGear": 212,
       "participatesInComparisons": 58,
       "uniqueComparisonsEnabled": 21,
       "bestPriceCount": 34
+    },
+    {
+      "storeId": "27baseball",
+      "storeName": "27 Baseball",
+      "domain": "27baseball.com",
+      "country": "US",
+      "zone": "us",
+      "currency": "USD",
+      "type": "retailer",
+      "merchantGroup": "27baseball",
+      "totalGear": 296,
+      "inStockGear": 296,
+      "participatesInComparisons": 109,
+      "uniqueComparisonsEnabled": 60,
+      "bestPriceCount": 32
     },
     {
       "storeId": "bigleaguesports-ca",
@@ -312,9 +312,9 @@
       "type": "retailer",
       "merchantGroup": "hitafterhit",
       "totalGear": 1216,
-      "inStockGear": 1025,
-      "participatesInComparisons": 354,
-      "uniqueComparisonsEnabled": 110,
+      "inStockGear": 1023,
+      "participatesInComparisons": 353,
+      "uniqueComparisonsEnabled": 109,
       "bestPriceCount": 28
     },
     {
@@ -822,7 +822,7 @@
       "type": "retailer",
       "merchantGroup": "k2baseball-au",
       "totalGear": 60,
-      "inStockGear": 52,
+      "inStockGear": 51,
       "participatesInComparisons": 9,
       "uniqueComparisonsEnabled": 7,
       "bestPriceCount": 0
