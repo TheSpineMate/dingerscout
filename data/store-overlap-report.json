@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T04:51:19.117Z",
+  "generatedAt": "2026-12-27T11:28:08.923Z",
   "totalComparedModels": 1981,
   "stores": [
     {
@@ -180,7 +180,7 @@
       "inStockGear": 511,
       "participatesInComparisons": 272,
       "uniqueComparisonsEnabled": 71,
-      "bestPriceCount": 72
+      "bestPriceCount": 73
     },
     {
       "storeId": "lesandlot",
@@ -207,10 +207,10 @@
       "type": "retailer",
       "merchantGroup": "spcsports",
       "totalGear": 1547,
-      "inStockGear": 835,
-      "participatesInComparisons": 237,
+      "inStockGear": 834,
+      "participatesInComparisons": 236,
       "uniqueComparisonsEnabled": 62,
-      "bestPriceCount": 55
+      "bestPriceCount": 54
     },
     {
       "storeId": "baseballexpress",
@@ -896,8 +896,8 @@
       "currency": "EUR",
       "type": "retailer",
       "merchantGroup": "tinino-es",
-      "totalGear": 53,
-      "inStockGear": 53,
+      "totalGear": 52,
+      "inStockGear": 52,
       "participatesInComparisons": 3,
       "uniqueComparisonsEnabled": 3,
       "bestPriceCount": 0
