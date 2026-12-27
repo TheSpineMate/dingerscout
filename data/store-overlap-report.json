@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T11:28:08.923Z",
-  "totalComparedModels": 1981,
+  "generatedAt": "2026-12-27T16:51:53.261Z",
+  "totalComparedModels": 1982,
   "stores": [
     {
       "storeId": "sourceforsports-ca",
@@ -27,7 +27,7 @@
       "type": "retailer",
       "merchantGroup": "headbangersports",
       "totalGear": 762,
-      "inStockGear": 730,
+      "inStockGear": 729,
       "participatesInComparisons": 397,
       "uniqueComparisonsEnabled": 111,
       "bestPriceCount": 156
@@ -43,9 +43,9 @@
       "merchantGroup": "bullpensports-ca",
       "totalGear": 748,
       "inStockGear": 717,
-      "participatesInComparisons": 334,
-      "uniqueComparisonsEnabled": 108,
-      "bestPriceCount": 136
+      "participatesInComparisons": 335,
+      "uniqueComparisonsEnabled": 109,
+      "bestPriceCount": 137
     },
     {
       "storeId": "smashitsports",
@@ -117,9 +117,9 @@
       "type": "retailer",
       "merchantGroup": "directsports",
       "totalGear": 795,
-      "inStockGear": 775,
-      "participatesInComparisons": 384,
-      "uniqueComparisonsEnabled": 102,
+      "inStockGear": 776,
+      "participatesInComparisons": 385,
+      "uniqueComparisonsEnabled": 103,
       "bestPriceCount": 105
     },
     {
@@ -180,7 +180,7 @@
       "inStockGear": 511,
       "participatesInComparisons": 272,
       "uniqueComparisonsEnabled": 71,
-      "bestPriceCount": 73
+      "bestPriceCount": 72
     },
     {
       "storeId": "lesandlot",
@@ -207,10 +207,10 @@
       "type": "retailer",
       "merchantGroup": "spcsports",
       "totalGear": 1547,
-      "inStockGear": 834,
-      "participatesInComparisons": 236,
+      "inStockGear": 836,
+      "participatesInComparisons": 237,
       "uniqueComparisonsEnabled": 62,
-      "bestPriceCount": 54
+      "bestPriceCount": 55
     },
     {
       "storeId": "baseballexpress",
@@ -312,7 +312,7 @@
       "type": "retailer",
       "merchantGroup": "hitafterhit",
       "totalGear": 1216,
-      "inStockGear": 1023,
+      "inStockGear": 1021,
       "participatesInComparisons": 353,
       "uniqueComparisonsEnabled": 109,
       "bestPriceCount": 28
@@ -461,9 +461,9 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "liquidasport-ca",
-      "totalGear": 115,
-      "inStockGear": 106,
-      "participatesInComparisons": 43,
+      "totalGear": 114,
+      "inStockGear": 104,
+      "participatesInComparisons": 41,
       "uniqueComparisonsEnabled": 7,
       "bestPriceCount": 8
     },
