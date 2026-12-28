@@ -1,5 +1,5 @@
 [
-  { "storeId": "smashitsports", "program": "", "signupUrl": "", "commission": "", "cookieDays": 30, "status": "pending", "linkTemplate": "" },
+  { "storeId": "smashitsports", "program": "BixGrow", "signupUrl": "https://smashitsports.com/pages/affiliate-program", "commission": "5-10%", "cookieDays": 30, "status": "active", "linkTemplate": "{url}?bg_ref=w1cahSFs7t" },
   { "storeId": "headbangersports", "program": "", "signupUrl": "", "commission": "", "cookieDays": 30, "status": "pending", "linkTemplate": "" },
   { "storeId": "cheapbats", "program": "", "signupUrl": "", "commission": "", "cookieDays": 30, "status": "pending", "linkTemplate": "" },
   { "storeId": "diamondsportgear", "program": "", "signupUrl": "", "commission": "", "cookieDays": 30, "status": "pending", "linkTemplate": "" },

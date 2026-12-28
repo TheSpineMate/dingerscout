@@ -436,7 +436,7 @@
       if (!storeHost || hostMap[storeHost] || skipHosts[storeHost]) return;
 
       var rel = (el.getAttribute('rel') || '').toLowerCase();
-      var isAff = (rel.indexOf('sponsored') !== -1 || /(awin1\.com|sca_ref=|snowball=|avantlink|adtraction|goaffpro|[?&](ref|aff|aff_id|irclickid)=)/i.test(rawHref)) ? 1 : 0;
+      var isAff = (rel.indexOf('sponsored') !== -1 || /(awin1\.com|sca_ref=|bg_ref=|snowball=|avantlink|adtraction|goaffpro|[?&](ref|aff|aff_id|irclickid)=)/i.test(rawHref)) ? 1 : 0;
       var payload = JSON.stringify({
         site: siteId,
         store: storeHost,
