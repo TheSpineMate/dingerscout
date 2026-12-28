@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T13:41:12.790Z",
-  "totalComparedModels": 1981,
+  "generatedAt": "2026-12-28T16:51:27.025Z",
+  "totalComparedModels": 1978,
   "stores": [
     {
       "storeId": "sourceforsports-ca",
@@ -15,7 +15,7 @@
       "inStockGear": 784,
       "participatesInComparisons": 396,
       "uniqueComparisonsEnabled": 113,
-      "bestPriceCount": 216
+      "bestPriceCount": 215
     },
     {
       "storeId": "headbangersports",
@@ -26,11 +26,26 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "headbangersports",
-      "totalGear": 762,
-      "inStockGear": 729,
+      "totalGear": 763,
+      "inStockGear": 728,
       "participatesInComparisons": 397,
       "uniqueComparisonsEnabled": 111,
-      "bestPriceCount": 156
+      "bestPriceCount": 155
+    },
+    {
+      "storeId": "smashitsports",
+      "storeName": "Smash It Sports",
+      "domain": "smashitsports.com",
+      "country": "US",
+      "zone": "us",
+      "currency": "USD",
+      "type": "retailer",
+      "merchantGroup": "smashit-anarchy-group",
+      "totalGear": 1916,
+      "inStockGear": 780,
+      "participatesInComparisons": 333,
+      "uniqueComparisonsEnabled": 124,
+      "bestPriceCount": 134
     },
     {
       "storeId": "bullpensports-ca",
@@ -43,23 +58,8 @@
       "merchantGroup": "bullpensports-ca",
       "totalGear": 748,
       "inStockGear": 716,
-      "participatesInComparisons": 333,
-      "uniqueComparisonsEnabled": 109,
-      "bestPriceCount": 137
-    },
-    {
-      "storeId": "smashitsports",
-      "storeName": "Smash It Sports",
-      "domain": "smashitsports.com",
-      "country": "US",
-      "zone": "us",
-      "currency": "USD",
-      "type": "retailer",
-      "merchantGroup": "smashit-anarchy-group",
-      "totalGear": 1917,
-      "inStockGear": 780,
       "participatesInComparisons": 332,
-      "uniqueComparisonsEnabled": 123,
+      "uniqueComparisonsEnabled": 108,
       "bestPriceCount": 133
     },
     {
@@ -71,11 +71,11 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "homerunsports",
-      "totalGear": 739,
+      "totalGear": 738,
       "inStockGear": 445,
-      "participatesInComparisons": 171,
+      "participatesInComparisons": 172,
       "uniqueComparisonsEnabled": 47,
-      "bestPriceCount": 127
+      "bestPriceCount": 128
     },
     {
       "storeId": "cheapbats",
@@ -105,7 +105,7 @@
       "inStockGear": 778,
       "participatesInComparisons": 295,
       "uniqueComparisonsEnabled": 96,
-      "bestPriceCount": 107
+      "bestPriceCount": 105
     },
     {
       "storeId": "directsports",
@@ -117,10 +117,10 @@
       "type": "retailer",
       "merchantGroup": "directsports",
       "totalGear": 795,
-      "inStockGear": 776,
-      "participatesInComparisons": 385,
-      "uniqueComparisonsEnabled": 103,
-      "bestPriceCount": 105
+      "inStockGear": 775,
+      "participatesInComparisons": 384,
+      "uniqueComparisonsEnabled": 102,
+      "bestPriceCount": 103
     },
     {
       "storeId": "unitedsport-ca",
@@ -163,8 +163,8 @@
       "merchantGroup": "diamondsportgear",
       "totalGear": 891,
       "inStockGear": 828,
-      "participatesInComparisons": 378,
-      "uniqueComparisonsEnabled": 118,
+      "participatesInComparisons": 376,
+      "uniqueComparisonsEnabled": 116,
       "bestPriceCount": 78
     },
     {
@@ -191,11 +191,11 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "lesandlot",
-      "totalGear": 368,
-      "inStockGear": 368,
-      "participatesInComparisons": 143,
-      "uniqueComparisonsEnabled": 44,
-      "bestPriceCount": 57
+      "totalGear": 364,
+      "inStockGear": 364,
+      "participatesInComparisons": 139,
+      "uniqueComparisonsEnabled": 41,
+      "bestPriceCount": 61
     },
     {
       "storeId": "spcsports",
@@ -207,10 +207,10 @@
       "type": "retailer",
       "merchantGroup": "spcsports",
       "totalGear": 1547,
-      "inStockGear": 836,
+      "inStockGear": 835,
       "participatesInComparisons": 237,
       "uniqueComparisonsEnabled": 62,
-      "bestPriceCount": 55
+      "bestPriceCount": 54
     },
     {
       "storeId": "baseballexpress",
@@ -288,6 +288,21 @@
       "bestPriceCount": 32
     },
     {
+      "storeId": "ausport-au",
+      "storeName": "Ausport SuperStore",
+      "domain": "ausport.com.au",
+      "country": "AU",
+      "zone": "au",
+      "currency": "AUD",
+      "type": "retailer",
+      "merchantGroup": "ausport-au",
+      "totalGear": 787,
+      "inStockGear": 284,
+      "participatesInComparisons": 111,
+      "uniqueComparisonsEnabled": 45,
+      "bestPriceCount": 31
+    },
+    {
       "storeId": "bigleaguesports-ca",
       "storeName": "Big League Sports Excellence",
       "domain": "bigleaguesportsexcellence.ca",
@@ -318,21 +333,6 @@
       "bestPriceCount": 28
     },
     {
-      "storeId": "ausport-au",
-      "storeName": "Ausport SuperStore",
-      "domain": "ausport.com.au",
-      "country": "AU",
-      "zone": "au",
-      "currency": "AUD",
-      "type": "retailer",
-      "merchantGroup": "ausport-au",
-      "totalGear": 787,
-      "inStockGear": 284,
-      "participatesInComparisons": 111,
-      "uniqueComparisonsEnabled": 45,
-      "bestPriceCount": 28
-    },
-    {
       "storeId": "sportszonecanada",
       "storeName": "SportsZone Canada",
       "domain": "sportszonecanada.com",
@@ -358,8 +358,8 @@
       "merchantGroup": "charlierosebaseball",
       "totalGear": 785,
       "inStockGear": 785,
-      "participatesInComparisons": 346,
-      "uniqueComparisonsEnabled": 123,
+      "participatesInComparisons": 347,
+      "uniqueComparisonsEnabled": 124,
       "bestPriceCount": 22
     },
     {
@@ -402,8 +402,8 @@
       "type": "brand",
       "merchantGroup": "amer-sports-official",
       "totalGear": 236,
-      "inStockGear": 130,
-      "participatesInComparisons": 83,
+      "inStockGear": 131,
+      "participatesInComparisons": 84,
       "uniqueComparisonsEnabled": 22,
       "bestPriceCount": 13
     },
@@ -423,21 +423,6 @@
       "bestPriceCount": 13
     },
     {
-      "storeId": "timeoutsports-ca",
-      "storeName": "Time Out Source for Sports",
-      "domain": "timeoutsports.ca",
-      "country": "CA",
-      "zone": "ca",
-      "currency": "CAD",
-      "type": "retailer",
-      "merchantGroup": "sourceforsports-group",
-      "totalGear": 267,
-      "inStockGear": 116,
-      "participatesInComparisons": 66,
-      "uniqueComparisonsEnabled": 27,
-      "bestPriceCount": 10
-    },
-    {
       "storeId": "base2base-au",
       "storeName": "Base 2 Base Sports",
       "domain": "base2base.com.au",
@@ -451,6 +436,21 @@
       "participatesInComparisons": 37,
       "uniqueComparisonsEnabled": 18,
       "bestPriceCount": 10
+    },
+    {
+      "storeId": "timeoutsports-ca",
+      "storeName": "Time Out Source for Sports",
+      "domain": "timeoutsports.ca",
+      "country": "CA",
+      "zone": "ca",
+      "currency": "CAD",
+      "type": "retailer",
+      "merchantGroup": "sourceforsports-group",
+      "totalGear": 267,
+      "inStockGear": 116,
+      "participatesInComparisons": 66,
+      "uniqueComparisonsEnabled": 27,
+      "bestPriceCount": 9
     },
     {
       "storeId": "liquidasport-ca",
@@ -673,8 +673,8 @@
       "merchantGroup": "dugout-nz",
       "totalGear": 53,
       "inStockGear": 45,
-      "participatesInComparisons": 24,
-      "uniqueComparisonsEnabled": 4,
+      "participatesInComparisons": 23,
+      "uniqueComparisonsEnabled": 3,
       "bestPriceCount": 1
     },
     {
