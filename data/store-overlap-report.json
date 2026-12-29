@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T04:51:23.831Z",
+  "generatedAt": "2026-12-29T13:02:44.320Z",
   "totalComparedModels": 1975,
   "stores": [
     {
@@ -45,7 +45,7 @@
       "inStockGear": 779,
       "participatesInComparisons": 333,
       "uniqueComparisonsEnabled": 124,
-      "bestPriceCount": 134
+      "bestPriceCount": 133
     },
     {
       "storeId": "bullpensports-ca",
@@ -71,11 +71,11 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "homerunsports",
-      "totalGear": 738,
-      "inStockGear": 444,
-      "participatesInComparisons": 171,
+      "totalGear": 739,
+      "inStockGear": 445,
+      "participatesInComparisons": 172,
       "uniqueComparisonsEnabled": 46,
-      "bestPriceCount": 127
+      "bestPriceCount": 128
     },
     {
       "storeId": "cheapbats",
@@ -326,7 +326,7 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "hitafterhit",
-      "totalGear": 1215,
+      "totalGear": 1210,
       "inStockGear": 1020,
       "participatesInComparisons": 352,
       "uniqueComparisonsEnabled": 107,
@@ -567,7 +567,7 @@
       "type": "retailer",
       "merchantGroup": "baseballandsoftball-uk",
       "totalGear": 136,
-      "inStockGear": 47,
+      "inStockGear": 48,
       "participatesInComparisons": 21,
       "uniqueComparisonsEnabled": 13,
       "bestPriceCount": 2

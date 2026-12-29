@@ -1,6 +1,6 @@
 {
   "floorDate": "2026-12-18",
-  "updatedAt": "2026-12-29T04:51:24.849Z",
+  "updatedAt": "2026-12-29T13:02:45.529Z",
   "products": {
     "2027-rawlings-icon-the-chosen-one-3-bbcor-baseball-bat-rbb7ione3-3-nzq0": [
       {
@@ -26321,7 +26321,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 299.99
+        "p": 243.9
       }
     ],
     "wilson-a2000-1975-11-75-baseball-glove-j2no": [
@@ -396211,7 +396211,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 265.51
+        "p": 266.21
       }
     ],
     "2024-wilson-a2k-super-snakeskin-mh23-michael-harris-ii-12-75-outfield-baseba-gazf": [
@@ -558138,6 +558138,12 @@
       {
         "d": "2026-12-29",
         "p": 319.96
+      }
+    ],
+    "rawlings-pcm30-player-preferred-catcher-s-mitt-uncm": [
+      {
+        "d": "2026-12-29",
+        "p": 106.5
       }
     ]
   }
