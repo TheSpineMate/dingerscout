@@ -1,6 +1,6 @@
 {
   "floorDate": "2026-12-18",
-  "updatedAt": "2026-12-29T16:51:29.447Z",
+  "updatedAt": "2026-12-29T22:27:04.510Z",
   "products": {
     "2027-rawlings-icon-the-chosen-one-3-bbcor-baseball-bat-rbb7ione3-3-nzq0": [
       {
@@ -1349,7 +1349,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 199.95
+        "p": 199.97
       }
     ],
     "2026-easton-hype-fire-10-usssa-baseball-bat-eut6hyp10-10-c3j9": [
@@ -2049,7 +2049,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 159.95
+        "p": 169.95
       }
     ],
     "2026-easton-hype-fire-10-usa-baseball-bat-eus6hyp10-10-hslt": [
@@ -45461,7 +45461,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 299.99
+        "p": 264.18
       }
     ],
     "2027-easton-dub-darkside-8-usssa-baseball-bat-eut7dbds8-8-2qvh": [
@@ -52955,7 +52955,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 129.95
+        "p": 111.22
       }
     ],
     "easton-fundamental-fastpitch-softball-glove-13-fmfp13-g274": [
@@ -209725,7 +209725,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 119.95
+        "p": 174.95
       }
     ],
     "new-2026-rawlings-clout-ai-usssa-baseball-bat-8-iisc": [
@@ -209775,7 +209775,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 119.95
+        "p": 174.95
       }
     ],
     "louisville-slugger-2026-backyard-baseball-limited-edition-aluminum-power-usa-mvd5": [
@@ -315539,7 +315539,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 193.97
+        "p": 194.66
       }
     ],
     "kr3-eagle-magnum-c271xl-53ti": [
@@ -315589,7 +315589,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 193.97
+        "p": 194.66
       }
     ],
     "kr3-custom-wood-bat-ne6k": [
@@ -315639,7 +315639,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 193.97
+        "p": 194.66
       }
     ],
     "victus-vandal-lev3-youth-usssa-baseball-bat-8oz-vsbv38-8-61tg": [
@@ -396211,7 +396211,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 265.58
+        "p": 266.27
       }
     ],
     "2024-wilson-a2k-super-snakeskin-mh23-michael-harris-ii-12-75-outfield-baseba-gazf": [
@@ -495087,7 +495087,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 347.61
+        "p": 264.18
       }
     ],
     "2026-spring-wilson-a2k-1975a-gy-purple-tro-11-75-sqhr": [
@@ -507599,7 +507599,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 365.69
+        "p": 366.38
       }
     ],
     "marucci-rckless-gen-2-hybrid-puck-bbcor-baseball-bat-2026-3-8l1z": [
@@ -508041,7 +508041,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 367.78
+        "p": 368.47
       }
     ],
     "2024-easton-ghost-advanced-10-fastpitch-softball-bat-efp4ghad10-10-p7gf": [
@@ -558172,6 +558172,42 @@
       {
         "d": "2026-12-29",
         "p": 278.08
+      }
+    ],
+    "victus-pro-reserve-bwitt7-maple-wood-baseball-bat-vrwmbw7-ch-ng-lvn3": [
+      {
+        "d": "2026-12-29",
+        "p": 209.95
+      }
+    ],
+    "marucci-maple-pro-composite-wood-baseball-bat-mcbpc1-4r04": [
+      {
+        "d": "2026-12-29",
+        "p": 249.99
+      }
+    ],
+    "baum-bat-maple-standard-gold-stock-5-black-wood-baseball-bat-bbmsgstkpro5-bk-z9yx": [
+      {
+        "d": "2026-12-29",
+        "p": 299.99
+      }
+    ],
+    "baum-bat-maple-flared-gold-stock-3-black-wood-baseball-bat-bbmfgstockpro-bk-dxno": [
+      {
+        "d": "2026-12-29",
+        "p": 299.99
+      }
+    ],
+    "rawlings-pro-preferred-prosbh3-bryce-harper-model-13-baseball-first-base-mit-v5qi": [
+      {
+        "d": "2026-12-29",
+        "p": 349.97
+      }
+    ],
+    "wilson-a2000-2026-oct-of-the-month-1720-11-5-infield-glove-jul7": [
+      {
+        "d": "2026-12-29",
+        "p": 349.99
       }
     ]
   }
