@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T00:50:46.752Z",
-  "totalComparedModels": 1973,
+  "generatedAt": "2026-12-29T04:51:23.831Z",
+  "totalComparedModels": 1975,
   "stores": [
     {
       "storeId": "sourceforsports-ca",
@@ -103,8 +103,8 @@
       "merchantGroup": "sportsexcellence-group",
       "totalGear": 1593,
       "inStockGear": 777,
-      "participatesInComparisons": 295,
-      "uniqueComparisonsEnabled": 97,
+      "participatesInComparisons": 296,
+      "uniqueComparisonsEnabled": 98,
       "bestPriceCount": 106
     },
     {
@@ -118,9 +118,9 @@
       "merchantGroup": "directsports",
       "totalGear": 795,
       "inStockGear": 775,
-      "participatesInComparisons": 383,
-      "uniqueComparisonsEnabled": 101,
-      "bestPriceCount": 102
+      "participatesInComparisons": 382,
+      "uniqueComparisonsEnabled": 100,
+      "bestPriceCount": 101
     },
     {
       "storeId": "unitedsport-ca",
@@ -162,9 +162,9 @@
       "type": "retailer",
       "merchantGroup": "diamondsportgear",
       "totalGear": 891,
-      "inStockGear": 828,
-      "participatesInComparisons": 376,
-      "uniqueComparisonsEnabled": 116,
+      "inStockGear": 827,
+      "participatesInComparisons": 375,
+      "uniqueComparisonsEnabled": 115,
       "bestPriceCount": 78
     },
     {
@@ -281,10 +281,10 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "27baseball",
-      "totalGear": 296,
-      "inStockGear": 296,
-      "participatesInComparisons": 109,
-      "uniqueComparisonsEnabled": 60,
+      "totalGear": 295,
+      "inStockGear": 295,
+      "participatesInComparisons": 110,
+      "uniqueComparisonsEnabled": 61,
       "bestPriceCount": 32
     },
     {
@@ -328,8 +328,8 @@
       "merchantGroup": "hitafterhit",
       "totalGear": 1215,
       "inStockGear": 1020,
-      "participatesInComparisons": 351,
-      "uniqueComparisonsEnabled": 106,
+      "participatesInComparisons": 352,
+      "uniqueComparisonsEnabled": 107,
       "bestPriceCount": 28
     },
     {
@@ -341,11 +341,11 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "sportszonecanada",
-      "totalGear": 395,
-      "inStockGear": 317,
-      "participatesInComparisons": 91,
-      "uniqueComparisonsEnabled": 36,
-      "bestPriceCount": 23
+      "totalGear": 396,
+      "inStockGear": 318,
+      "participatesInComparisons": 92,
+      "uniqueComparisonsEnabled": 37,
+      "bestPriceCount": 24
     },
     {
       "storeId": "charlierosebaseball",
@@ -372,10 +372,10 @@
       "type": "brand",
       "merchantGroup": "amer-sports-official",
       "totalGear": 188,
-      "inStockGear": 138,
-      "participatesInComparisons": 114,
-      "uniqueComparisonsEnabled": 20,
-      "bestPriceCount": 15
+      "inStockGear": 140,
+      "participatesInComparisons": 116,
+      "uniqueComparisonsEnabled": 22,
+      "bestPriceCount": 17
     },
     {
       "storeId": "dropzonesportsgear",
@@ -386,7 +386,7 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "dropzonesportsgear",
-      "totalGear": 118,
+      "totalGear": 117,
       "inStockGear": 106,
       "participatesInComparisons": 69,
       "uniqueComparisonsEnabled": 18,
