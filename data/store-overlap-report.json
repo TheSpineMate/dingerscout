@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T13:02:44.320Z",
+  "generatedAt": "2026-12-29T16:51:28.127Z",
   "totalComparedModels": 1975,
   "stores": [
     {
@@ -26,26 +26,11 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "headbangersports",
-      "totalGear": 768,
-      "inStockGear": 735,
-      "participatesInComparisons": 397,
+      "totalGear": 769,
+      "inStockGear": 736,
+      "participatesInComparisons": 398,
       "uniqueComparisonsEnabled": 111,
-      "bestPriceCount": 155
-    },
-    {
-      "storeId": "smashitsports",
-      "storeName": "Smash It Sports",
-      "domain": "smashitsports.com",
-      "country": "US",
-      "zone": "us",
-      "currency": "USD",
-      "type": "retailer",
-      "merchantGroup": "smashit-anarchy-group",
-      "totalGear": 1916,
-      "inStockGear": 779,
-      "participatesInComparisons": 333,
-      "uniqueComparisonsEnabled": 124,
-      "bestPriceCount": 133
+      "bestPriceCount": 157
     },
     {
       "storeId": "bullpensports-ca",
@@ -60,6 +45,21 @@
       "inStockGear": 715,
       "participatesInComparisons": 332,
       "uniqueComparisonsEnabled": 108,
+      "bestPriceCount": 135
+    },
+    {
+      "storeId": "smashitsports",
+      "storeName": "Smash It Sports",
+      "domain": "smashitsports.com",
+      "country": "US",
+      "zone": "us",
+      "currency": "USD",
+      "type": "retailer",
+      "merchantGroup": "smashit-anarchy-group",
+      "totalGear": 1916,
+      "inStockGear": 779,
+      "participatesInComparisons": 333,
+      "uniqueComparisonsEnabled": 125,
       "bestPriceCount": 132
     },
     {
@@ -72,7 +72,7 @@
       "type": "retailer",
       "merchantGroup": "homerunsports",
       "totalGear": 739,
-      "inStockGear": 445,
+      "inStockGear": 444,
       "participatesInComparisons": 172,
       "uniqueComparisonsEnabled": 46,
       "bestPriceCount": 128
@@ -87,7 +87,7 @@
       "type": "retailer",
       "merchantGroup": "cheapbats",
       "totalGear": 1760,
-      "inStockGear": 1145,
+      "inStockGear": 1144,
       "participatesInComparisons": 340,
       "uniqueComparisonsEnabled": 124,
       "bestPriceCount": 110
@@ -191,8 +191,8 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "lesandlot",
-      "totalGear": 368,
-      "inStockGear": 368,
+      "totalGear": 367,
+      "inStockGear": 367,
       "participatesInComparisons": 139,
       "uniqueComparisonsEnabled": 41,
       "bestPriceCount": 61
@@ -288,21 +288,6 @@
       "bestPriceCount": 32
     },
     {
-      "storeId": "ausport-au",
-      "storeName": "Ausport SuperStore",
-      "domain": "ausport.com.au",
-      "country": "AU",
-      "zone": "au",
-      "currency": "AUD",
-      "type": "retailer",
-      "merchantGroup": "ausport-au",
-      "totalGear": 787,
-      "inStockGear": 283,
-      "participatesInComparisons": 111,
-      "uniqueComparisonsEnabled": 45,
-      "bestPriceCount": 31
-    },
-    {
       "storeId": "bigleaguesports-ca",
       "storeName": "Big League Sports Excellence",
       "domain": "bigleaguesportsexcellence.ca",
@@ -330,6 +315,21 @@
       "inStockGear": 1020,
       "participatesInComparisons": 352,
       "uniqueComparisonsEnabled": 107,
+      "bestPriceCount": 28
+    },
+    {
+      "storeId": "ausport-au",
+      "storeName": "Ausport SuperStore",
+      "domain": "ausport.com.au",
+      "country": "AU",
+      "zone": "au",
+      "currency": "AUD",
+      "type": "retailer",
+      "merchantGroup": "ausport-au",
+      "totalGear": 787,
+      "inStockGear": 283,
+      "participatesInComparisons": 111,
+      "uniqueComparisonsEnabled": 45,
       "bestPriceCount": 28
     },
     {
@@ -573,21 +573,6 @@
       "bestPriceCount": 2
     },
     {
-      "storeId": "batflip",
-      "storeName": "Bat Flip",
-      "domain": "batflip.co",
-      "country": "US",
-      "zone": "us",
-      "currency": "USD",
-      "type": "retailer",
-      "merchantGroup": "batflip",
-      "totalGear": 131,
-      "inStockGear": 47,
-      "participatesInComparisons": 14,
-      "uniqueComparisonsEnabled": 4,
-      "bestPriceCount": 2
-    },
-    {
       "storeId": "kr3bats",
       "storeName": "KR3 Bats Official",
       "domain": "kr3bats.com",
@@ -674,6 +659,21 @@
       "totalGear": 53,
       "inStockGear": 45,
       "participatesInComparisons": 23,
+      "uniqueComparisonsEnabled": 3,
+      "bestPriceCount": 1
+    },
+    {
+      "storeId": "batflip",
+      "storeName": "Bat Flip",
+      "domain": "batflip.co",
+      "country": "US",
+      "zone": "us",
+      "currency": "USD",
+      "type": "retailer",
+      "merchantGroup": "batflip",
+      "totalGear": 131,
+      "inStockGear": 47,
+      "participatesInComparisons": 14,
       "uniqueComparisonsEnabled": 3,
       "bestPriceCount": 1
     },
