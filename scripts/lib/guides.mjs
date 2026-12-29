@@ -156,6 +156,7 @@ export function buildGuides(catalog) {
             </tbody>
           </table>
         </div>
+        <p class="guide-caption">Live catalog check: prices and availability verified twice daily across ${storeCount} specialist shops on DingerScout.</p>
 
         <h2>2. Fastpitch Softball Bat Sizing (-11, -10, -9, -8)</h2>
         <p>Fastpitch softball bats use a <strong>2 1/4" barrel</strong> engineered for 11-inch and 12-inch softballs and carry dual <strong>USA/ASA + USSSA Fastpitch</strong> stamps on almost every flagship composite:</p>
@@ -212,6 +213,7 @@ export function buildGuides(catalog) {
             </tbody>
           </table>
         </div>
+        <p class="guide-caption">Live catalog check: prices and availability verified twice daily across ${storeCount} specialist shops on DingerScout.</p>
 
         <h2>2. Leather Tiers: Steerhide vs. Kip vs. Game-Ready</h2>
         <ul>
