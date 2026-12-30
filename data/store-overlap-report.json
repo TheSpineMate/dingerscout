@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T04:51:02.133Z",
+  "generatedAt": "2026-12-30T12:15:36.400Z",
   "totalComparedModels": 1975,
   "stores": [
     {
@@ -59,7 +59,7 @@
       "totalGear": 1918,
       "inStockGear": 782,
       "participatesInComparisons": 334,
-      "uniqueComparisonsEnabled": 125,
+      "uniqueComparisonsEnabled": 124,
       "bestPriceCount": 132
     },
     {
@@ -89,7 +89,7 @@
       "totalGear": 1760,
       "inStockGear": 1143,
       "participatesInComparisons": 340,
-      "uniqueComparisonsEnabled": 124,
+      "uniqueComparisonsEnabled": 123,
       "bestPriceCount": 110
     },
     {
@@ -208,7 +208,7 @@
       "merchantGroup": "spcsports",
       "totalGear": 1547,
       "inStockGear": 833,
-      "participatesInComparisons": 237,
+      "participatesInComparisons": 241,
       "uniqueComparisonsEnabled": 62,
       "bestPriceCount": 54
     },
@@ -312,7 +312,7 @@
       "type": "retailer",
       "merchantGroup": "ausport-au",
       "totalGear": 787,
-      "inStockGear": 284,
+      "inStockGear": 289,
       "participatesInComparisons": 111,
       "uniqueComparisonsEnabled": 45,
       "bestPriceCount": 28
@@ -326,9 +326,9 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "hitafterhit",
-      "totalGear": 1196,
-      "inStockGear": 1020,
-      "participatesInComparisons": 351,
+      "totalGear": 1170,
+      "inStockGear": 1019,
+      "participatesInComparisons": 350,
       "uniqueComparisonsEnabled": 106,
       "bestPriceCount": 27
     },
@@ -372,7 +372,7 @@
       "type": "brand",
       "merchantGroup": "amer-sports-official",
       "totalGear": 188,
-      "inStockGear": 138,
+      "inStockGear": 139,
       "participatesInComparisons": 114,
       "uniqueComparisonsEnabled": 20,
       "bestPriceCount": 16
