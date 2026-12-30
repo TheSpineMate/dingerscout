@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T12:15:36.400Z",
+  "generatedAt": "2026-12-30T16:51:12.759Z",
   "totalComparedModels": 1975,
   "stores": [
     {
@@ -15,7 +15,7 @@
       "inStockGear": 784,
       "participatesInComparisons": 397,
       "uniqueComparisonsEnabled": 113,
-      "bestPriceCount": 216
+      "bestPriceCount": 217
     },
     {
       "storeId": "headbangersports",
@@ -56,11 +56,11 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "smashit-anarchy-group",
-      "totalGear": 1918,
-      "inStockGear": 782,
-      "participatesInComparisons": 334,
+      "totalGear": 1921,
+      "inStockGear": 786,
+      "participatesInComparisons": 336,
       "uniqueComparisonsEnabled": 124,
-      "bestPriceCount": 132
+      "bestPriceCount": 133
     },
     {
       "storeId": "homerunsports",
@@ -105,7 +105,7 @@
       "inStockGear": 776,
       "participatesInComparisons": 297,
       "uniqueComparisonsEnabled": 99,
-      "bestPriceCount": 106
+      "bestPriceCount": 107
     },
     {
       "storeId": "directsports",
@@ -116,11 +116,11 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "directsports",
-      "totalGear": 795,
-      "inStockGear": 775,
-      "participatesInComparisons": 382,
-      "uniqueComparisonsEnabled": 100,
-      "bestPriceCount": 101
+      "totalGear": 794,
+      "inStockGear": 776,
+      "participatesInComparisons": 383,
+      "uniqueComparisonsEnabled": 101,
+      "bestPriceCount": 102
     },
     {
       "storeId": "unitedsport-ca",
@@ -206,7 +206,7 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "spcsports",
-      "totalGear": 1547,
+      "totalGear": 1548,
       "inStockGear": 833,
       "participatesInComparisons": 241,
       "uniqueComparisonsEnabled": 62,
@@ -222,9 +222,9 @@
       "type": "retailer",
       "merchantGroup": "teamexpress-group",
       "totalGear": 690,
-      "inStockGear": 645,
+      "inStockGear": 644,
       "participatesInComparisons": 179,
-      "uniqueComparisonsEnabled": 72,
+      "uniqueComparisonsEnabled": 71,
       "bestPriceCount": 49
     },
     {
@@ -252,7 +252,7 @@
       "type": "retailer",
       "merchantGroup": "cyclonetaylor-ca",
       "totalGear": 290,
-      "inStockGear": 153,
+      "inStockGear": 154,
       "participatesInComparisons": 95,
       "uniqueComparisonsEnabled": 32,
       "bestPriceCount": 36
@@ -327,7 +327,7 @@
       "type": "retailer",
       "merchantGroup": "hitafterhit",
       "totalGear": 1170,
-      "inStockGear": 1019,
+      "inStockGear": 1018,
       "participatesInComparisons": 350,
       "uniqueComparisonsEnabled": 106,
       "bestPriceCount": 27
@@ -344,8 +344,8 @@
       "totalGear": 396,
       "inStockGear": 319,
       "participatesInComparisons": 93,
-      "uniqueComparisonsEnabled": 38,
-      "bestPriceCount": 24
+      "uniqueComparisonsEnabled": 37,
+      "bestPriceCount": 23
     },
     {
       "storeId": "charlierosebaseball",
@@ -359,7 +359,7 @@
       "totalGear": 786,
       "inStockGear": 786,
       "participatesInComparisons": 347,
-      "uniqueComparisonsEnabled": 124,
+      "uniqueComparisonsEnabled": 123,
       "bestPriceCount": 22
     },
     {
@@ -375,22 +375,7 @@
       "inStockGear": 139,
       "participatesInComparisons": 114,
       "uniqueComparisonsEnabled": 20,
-      "bestPriceCount": 16
-    },
-    {
-      "storeId": "dropzonesportsgear",
-      "storeName": "Drop Zone Sports Gear",
-      "domain": "dropzonesportsgear.com",
-      "country": "US",
-      "zone": "us",
-      "currency": "USD",
-      "type": "retailer",
-      "merchantGroup": "dropzonesportsgear",
-      "totalGear": 117,
-      "inStockGear": 106,
-      "participatesInComparisons": 69,
-      "uniqueComparisonsEnabled": 18,
-      "bestPriceCount": 13
+      "bestPriceCount": 15
     },
     {
       "storeId": "skatersedge-ca",
@@ -408,6 +393,21 @@
       "bestPriceCount": 13
     },
     {
+      "storeId": "dropzonesportsgear",
+      "storeName": "Drop Zone Sports Gear",
+      "domain": "dropzonesportsgear.com",
+      "country": "US",
+      "zone": "us",
+      "currency": "USD",
+      "type": "retailer",
+      "merchantGroup": "dropzonesportsgear",
+      "totalGear": 117,
+      "inStockGear": 106,
+      "participatesInComparisons": 68,
+      "uniqueComparisonsEnabled": 16,
+      "bestPriceCount": 12
+    },
+    {
       "storeId": "slugger",
       "storeName": "Louisville Slugger Official",
       "domain": "slugger.com",
@@ -417,10 +417,10 @@
       "type": "brand",
       "merchantGroup": "amer-sports-official",
       "totalGear": 236,
-      "inStockGear": 129,
-      "participatesInComparisons": 82,
-      "uniqueComparisonsEnabled": 21,
-      "bestPriceCount": 12
+      "inStockGear": 128,
+      "participatesInComparisons": 81,
+      "uniqueComparisonsEnabled": 20,
+      "bestPriceCount": 11
     },
     {
       "storeId": "timeoutsports-ca",
@@ -478,8 +478,8 @@
       "merchantGroup": "strikezonesports-au",
       "totalGear": 97,
       "inStockGear": 80,
-      "participatesInComparisons": 26,
-      "uniqueComparisonsEnabled": 10,
+      "participatesInComparisons": 27,
+      "uniqueComparisonsEnabled": 11,
       "bestPriceCount": 7
     },
     {
