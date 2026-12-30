@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T22:27:03.231Z",
-  "totalComparedModels": 1976,
+  "generatedAt": "2026-12-30T04:51:02.133Z",
+  "totalComparedModels": 1975,
   "stores": [
     {
       "storeId": "sourceforsports-ca",
@@ -14,7 +14,7 @@
       "totalGear": 784,
       "inStockGear": 784,
       "participatesInComparisons": 397,
-      "uniqueComparisonsEnabled": 114,
+      "uniqueComparisonsEnabled": 113,
       "bestPriceCount": 216
     },
     {
@@ -27,8 +27,8 @@
       "type": "retailer",
       "merchantGroup": "headbangersports",
       "totalGear": 770,
-      "inStockGear": 737,
-      "participatesInComparisons": 398,
+      "inStockGear": 735,
+      "participatesInComparisons": 397,
       "uniqueComparisonsEnabled": 111,
       "bestPriceCount": 157
     },
@@ -56,9 +56,9 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "smashit-anarchy-group",
-      "totalGear": 1917,
+      "totalGear": 1918,
       "inStockGear": 782,
-      "participatesInComparisons": 333,
+      "participatesInComparisons": 334,
       "uniqueComparisonsEnabled": 125,
       "bestPriceCount": 132
     },
@@ -102,7 +102,7 @@
       "type": "retailer",
       "merchantGroup": "sportsexcellence-group",
       "totalGear": 1593,
-      "inStockGear": 777,
+      "inStockGear": 776,
       "participatesInComparisons": 297,
       "uniqueComparisonsEnabled": 99,
       "bestPriceCount": 106
@@ -239,7 +239,7 @@
       "totalGear": 1214,
       "inStockGear": 355,
       "participatesInComparisons": 180,
-      "uniqueComparisonsEnabled": 52,
+      "uniqueComparisonsEnabled": 51,
       "bestPriceCount": 46
     },
     {
@@ -312,7 +312,7 @@
       "type": "retailer",
       "merchantGroup": "ausport-au",
       "totalGear": 787,
-      "inStockGear": 283,
+      "inStockGear": 284,
       "participatesInComparisons": 111,
       "uniqueComparisonsEnabled": 45,
       "bestPriceCount": 28
@@ -326,10 +326,10 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "hitafterhit",
-      "totalGear": 1210,
+      "totalGear": 1196,
       "inStockGear": 1020,
-      "participatesInComparisons": 352,
-      "uniqueComparisonsEnabled": 107,
+      "participatesInComparisons": 351,
+      "uniqueComparisonsEnabled": 106,
       "bestPriceCount": 27
     },
     {
@@ -372,10 +372,10 @@
       "type": "brand",
       "merchantGroup": "amer-sports-official",
       "totalGear": 188,
-      "inStockGear": 139,
-      "participatesInComparisons": 115,
-      "uniqueComparisonsEnabled": 21,
-      "bestPriceCount": 17
+      "inStockGear": 138,
+      "participatesInComparisons": 114,
+      "uniqueComparisonsEnabled": 20,
+      "bestPriceCount": 16
     },
     {
       "storeId": "dropzonesportsgear",
