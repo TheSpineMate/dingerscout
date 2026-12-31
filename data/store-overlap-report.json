@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T22:29:43.187Z",
-  "totalComparedModels": 1971,
+  "generatedAt": "2026-12-31T04:51:15.174Z",
+  "totalComparedModels": 1968,
   "stores": [
     {
       "storeId": "sourceforsports-ca",
@@ -27,10 +27,10 @@
       "type": "retailer",
       "merchantGroup": "headbangersports",
       "totalGear": 770,
-      "inStockGear": 735,
-      "participatesInComparisons": 396,
-      "uniqueComparisonsEnabled": 110,
-      "bestPriceCount": 156
+      "inStockGear": 731,
+      "participatesInComparisons": 393,
+      "uniqueComparisonsEnabled": 108,
+      "bestPriceCount": 154
     },
     {
       "storeId": "bullpensports-ca",
@@ -42,7 +42,7 @@
       "type": "retailer",
       "merchantGroup": "bullpensports-ca",
       "totalGear": 748,
-      "inStockGear": 713,
+      "inStockGear": 712,
       "participatesInComparisons": 332,
       "uniqueComparisonsEnabled": 108,
       "bestPriceCount": 135
@@ -72,7 +72,7 @@
       "type": "retailer",
       "merchantGroup": "homerunsports",
       "totalGear": 739,
-      "inStockGear": 444,
+      "inStockGear": 443,
       "participatesInComparisons": 172,
       "uniqueComparisonsEnabled": 46,
       "bestPriceCount": 128
@@ -117,7 +117,7 @@
       "type": "retailer",
       "merchantGroup": "directsports",
       "totalGear": 794,
-      "inStockGear": 776,
+      "inStockGear": 775,
       "participatesInComparisons": 382,
       "uniqueComparisonsEnabled": 100,
       "bestPriceCount": 101
@@ -150,7 +150,7 @@
       "inStockGear": 453,
       "participatesInComparisons": 216,
       "uniqueComparisonsEnabled": 54,
-      "bestPriceCount": 84
+      "bestPriceCount": 85
     },
     {
       "storeId": "diamondsportgear",
@@ -222,7 +222,7 @@
       "type": "retailer",
       "merchantGroup": "teamexpress-group",
       "totalGear": 690,
-      "inStockGear": 644,
+      "inStockGear": 643,
       "participatesInComparisons": 179,
       "uniqueComparisonsEnabled": 71,
       "bestPriceCount": 49
@@ -281,8 +281,8 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "27baseball",
-      "totalGear": 295,
-      "inStockGear": 295,
+      "totalGear": 294,
+      "inStockGear": 294,
       "participatesInComparisons": 110,
       "uniqueComparisonsEnabled": 61,
       "bestPriceCount": 32
@@ -296,11 +296,11 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "sportsexcellence-group",
-      "totalGear": 232,
-      "inStockGear": 229,
-      "participatesInComparisons": 102,
-      "uniqueComparisonsEnabled": 34,
-      "bestPriceCount": 30
+      "totalGear": 231,
+      "inStockGear": 228,
+      "participatesInComparisons": 101,
+      "uniqueComparisonsEnabled": 33,
+      "bestPriceCount": 29
     },
     {
       "storeId": "ausport-au",
@@ -328,8 +328,8 @@
       "merchantGroup": "hitafterhit",
       "totalGear": 1170,
       "inStockGear": 1018,
-      "participatesInComparisons": 350,
-      "uniqueComparisonsEnabled": 106,
+      "participatesInComparisons": 349,
+      "uniqueComparisonsEnabled": 105,
       "bestPriceCount": 27
     },
     {
@@ -372,10 +372,10 @@
       "type": "brand",
       "merchantGroup": "amer-sports-official",
       "totalGear": 188,
-      "inStockGear": 138,
-      "participatesInComparisons": 113,
-      "uniqueComparisonsEnabled": 19,
-      "bestPriceCount": 15
+      "inStockGear": 136,
+      "participatesInComparisons": 112,
+      "uniqueComparisonsEnabled": 18,
+      "bestPriceCount": 14
     },
     {
       "storeId": "dropzonesportsgear",
@@ -431,8 +431,8 @@
       "currency": "AUD",
       "type": "retailer",
       "merchantGroup": "base2base-au",
-      "totalGear": 122,
-      "inStockGear": 118,
+      "totalGear": 117,
+      "inStockGear": 117,
       "participatesInComparisons": 37,
       "uniqueComparisonsEnabled": 18,
       "bestPriceCount": 10
@@ -553,8 +553,8 @@
       "merchantGroup": "easton-au",
       "totalGear": 95,
       "inStockGear": 93,
-      "participatesInComparisons": 42,
-      "uniqueComparisonsEnabled": 11,
+      "participatesInComparisons": 41,
+      "uniqueComparisonsEnabled": 10,
       "bestPriceCount": 2
     },
     {
