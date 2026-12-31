@@ -1,6 +1,6 @@
 {
   "/": {
-    "hash": "08a41cffd7a5dd5363b6",
+    "hash": "fda6c0e593e9f7069e91",
     "date": "2026-12-31"
   },
   "/bbcor-bats/": {
@@ -12,15 +12,15 @@
     "date": "2026-12-31"
   },
   "/usa-bats/": {
-    "hash": "d245db14e1dd9f14bff3",
+    "hash": "3c8557abbd93cf04e2cf",
     "date": "2026-12-31"
   },
   "/fastpitch-bats/": {
-    "hash": "6ff69068736d55eeac85",
+    "hash": "ec2f5c15012540e35129",
     "date": "2026-12-31"
   },
   "/fielding-gloves/": {
-    "hash": "c20cd1d35c940410bb7d",
+    "hash": "5be1df5dea1fb91087fd",
     "date": "2026-12-31"
   },
   "/bbcor-bats/31-inch/": {
@@ -88,7 +88,7 @@
     "date": "2026-12-31"
   },
   "/usa-bats/wood-bats/": {
-    "hash": "e18e1fc89673b4f99701",
+    "hash": "dc3a34668afedc796a3d",
     "date": "2026-12-31"
   },
   "/usa-bats/usa-youth-bats/": {
@@ -112,55 +112,55 @@
     "date": "2026-12-29"
   },
   "/usa-bats/30-inch/": {
-    "hash": "4848b34246af0e06494d",
-    "date": "2026-12-30"
+    "hash": "8dda0c8bbade461f573d",
+    "date": "2026-12-31"
   },
   "/usa-bats/32-inch/": {
-    "hash": "cf78af80ae0eb4cc77f0",
+    "hash": "e4e756d735d83200511b",
     "date": "2026-12-31"
   },
   "/usa-bats/33-inch/": {
-    "hash": "15b5c2b99e8919f9e616",
+    "hash": "cee8e756d402e1068de9",
     "date": "2026-12-31"
   },
   "/usa-bats/34-inch/": {
-    "hash": "10cce3696d0166e5ab49",
+    "hash": "c480b2e4bb60813efc0d",
     "date": "2026-12-31"
   },
   "/usa-bats/under-150/": {
-    "hash": "3005d31e38f46c9483dd",
-    "date": "2026-12-30"
+    "hash": "f2c754fa169ebf8d0b9a",
+    "date": "2026-12-31"
   },
   "/fastpitch-bats/drop-10/": {
     "hash": "c924fc368669acde64d3",
     "date": "2026-12-30"
   },
   "/fastpitch-bats/drop-11/": {
-    "hash": "f1be8178e94f658b3dd9",
-    "date": "2026-12-30"
+    "hash": "5bb40067b4e8cb0cf390",
+    "date": "2026-12-31"
   },
   "/fastpitch-bats/drop-9/": {
-    "hash": "cab04d12840ea5f08a58",
-    "date": "2026-12-30"
+    "hash": "510b728fb558372af7e4",
+    "date": "2026-12-31"
   },
   "/fastpitch-bats/drop-8/": {
     "hash": "3d5689de369996d01d10",
     "date": "2026-12-31"
   },
   "/fastpitch-bats/31-inch/": {
-    "hash": "a6777564f6479505c4cf",
-    "date": "2026-12-30"
+    "hash": "0022f8f5927f563057c1",
+    "date": "2026-12-31"
   },
   "/fastpitch-bats/32-inch/": {
-    "hash": "10a25f5fd5c0f481fcd1",
-    "date": "2026-12-30"
+    "hash": "232bbec484d5f6b16fbc",
+    "date": "2026-12-31"
   },
   "/fastpitch-bats/33-inch/": {
-    "hash": "7a861bf07d75480954d3",
+    "hash": "6a9b53152afd3d39f1ea",
     "date": "2026-12-31"
   },
   "/fastpitch-bats/34-inch/": {
-    "hash": "39cafaade794c564e832",
+    "hash": "6c290ae28b66be8d7b53",
     "date": "2026-12-31"
   },
   "/fastpitch-bats/under-150/": {
@@ -168,11 +168,11 @@
     "date": "2026-12-30"
   },
   "/fastpitch-bats/under-250/": {
-    "hash": "c369e8e4d860b1a4ee51",
-    "date": "2026-12-30"
+    "hash": "50b76d0123c042b2002f",
+    "date": "2026-12-31"
   },
   "/fastpitch-bats/under-350/": {
-    "hash": "8ed58c2d78b79d1a93d5",
+    "hash": "83731e2b169644f0e463",
     "date": "2026-12-31"
   },
   "/fielding-gloves/left-hand-throw/": {
@@ -188,7 +188,7 @@
     "date": "2026-12-31"
   },
   "/fielding-gloves/catchers-mitts/": {
-    "hash": "ee433ea6ec268c13d994",
+    "hash": "df9b79754521a1c1b285",
     "date": "2026-12-31"
   },
   "/fielding-gloves/first-base-mitts/": {
@@ -220,11 +220,11 @@
     "date": "2026-12-31"
   },
   "/fielding-gloves/under-150/": {
-    "hash": "23ef00cf6f242a721987",
+    "hash": "0dee84489fbe749bd817",
     "date": "2026-12-31"
   },
   "/fielding-gloves/under-250/": {
-    "hash": "418fb2cdbd8858af6347",
+    "hash": "526e2b6f087d29170ce8",
     "date": "2026-12-31"
   },
   "/bbcor-bats/rawlings/": {
@@ -240,7 +240,7 @@
     "date": "2026-12-24"
   },
   "/fastpitch-bats/easton/": {
-    "hash": "ddd0ae8d9596d12513b2",
+    "hash": "2a5e806bc669a77e52c6",
     "date": "2026-12-31"
   },
   "/bbcor-bats/louisville-slugger/": {
@@ -352,8 +352,8 @@
     "date": "2026-12-23"
   },
   "/fielding-gloves/marucci/": {
-    "hash": "eb83066a5364a761b146",
-    "date": "2026-12-30"
+    "hash": "b7c63a218e982b111bf5",
+    "date": "2026-12-31"
   },
   "/usssa-bats/victus/": {
     "hash": "ceb3a8e9afb51af90e4e",
@@ -368,8 +368,8 @@
     "date": "2026-12-24"
   },
   "/usa-bats/axe-bat/": {
-    "hash": "66e5679b8206138590f4",
-    "date": "2026-12-30"
+    "hash": "b63a9ff7832c78dfd3ca",
+    "date": "2026-12-31"
   },
   "/usa-bats/warstic/": {
     "hash": "c0801003d39c20657d01",
@@ -392,7 +392,7 @@
     "date": "2026-12-29"
   },
   "/brands/": {
-    "hash": "739b98339f3d43283486",
+    "hash": "cbcc2ab45aeb10a2da9d",
     "date": "2026-12-31"
   },
   "/brands/rawlings/": {
@@ -404,7 +404,7 @@
     "date": "2026-12-31"
   },
   "/brands/easton/": {
-    "hash": "c3e2ad350bbf137d399e",
+    "hash": "f47f93a1e517e6e08783",
     "date": "2026-12-31"
   },
   "/brands/mizuno/": {
@@ -412,7 +412,7 @@
     "date": "2026-12-31"
   },
   "/brands/marucci/": {
-    "hash": "7ff46bb0d843c9fa9cb9",
+    "hash": "8f2efc8976857ff276c6",
     "date": "2026-12-31"
   },
   "/brands/louisville-slugger/": {
@@ -432,7 +432,7 @@
     "date": "2026-12-30"
   },
   "/brands/kr3/": {
-    "hash": "e65253032591465e250d",
+    "hash": "aee89b66ba345cdeeeb4",
     "date": "2026-12-31"
   },
   "/brands/warstic/": {
@@ -448,8 +448,8 @@
     "date": "2026-12-28"
   },
   "/brands/axe-bat/": {
-    "hash": "07b5ef1bf27443624350",
-    "date": "2026-12-30"
+    "hash": "9edcb7b16832301cd279",
+    "date": "2026-12-31"
   },
   "/brands/old-hickory/": {
     "hash": "c138eb927f4234ce481b",
@@ -1508,15 +1508,15 @@
     "date": "2026-12-25"
   },
   "/p/kr3-birch-crossover-m110-thza/": {
-    "hash": "fb810a6f65c4d9253dc9",
+    "hash": "b418f9382f1c6686a7be",
     "date": "2026-12-31"
   },
   "/p/kr3-birch-crossover-i13-1c87/": {
-    "hash": "c466db3c060c37254a6c",
+    "hash": "f2afb7bc844bf9ee38e4",
     "date": "2026-12-31"
   },
   "/p/kr3-birch-crossover-c243-3amw/": {
-    "hash": "877b86ba822af01c2797",
+    "hash": "81f8e7fea60e53355af8",
     "date": "2026-12-31"
   },
   "/p/rawlings-shut-out-12-first-base-softball-mitt-glove-rsofbm12w-c9kl/": {
@@ -1735,13 +1735,13 @@
     "hash": "49e030dac16f14884dbe",
     "date": "2026-12-13"
   },
-  "/p/2025-easton-ghost-og-9-fastpitch-softball-bat-efp5ghog9-9-srvg/": {
-    "hash": "579690f85004b46506b7",
-    "date": "2026-12-28"
-  },
   "/p/2025-easton-ghost-og-10-fastpitch-softball-bat-efp5ghog10-10-snq1/": {
-    "hash": "87e92c1a6082d91612f8",
-    "date": "2026-12-28"
+    "hash": "1cf7833dcc2d44497dd3",
+    "date": "2026-12-31"
+  },
+  "/p/2025-easton-ghost-og-9-fastpitch-softball-bat-efp5ghog9-9-srvg/": {
+    "hash": "0879608988d574b26add",
+    "date": "2026-12-31"
   },
   "/p/rawlings-pro-preferred-11-5-baseball-fielding-glove-pros204w-2rm-v311/": {
     "hash": "9db0f50c81af3f18d973",
@@ -2388,8 +2388,8 @@
     "date": "2026-12-13"
   },
   "/p/2025-easton-ghost-og-11-fastpitch-softball-bat-efp5ghog11-11-3q5y/": {
-    "hash": "865a4733855cf22fead4",
-    "date": "2026-12-28"
+    "hash": "4aa4cf49c74f349f8dc3",
+    "date": "2026-12-31"
   },
   "/p/louisville-slugger-kryo-10-fastpitch-softball-bat-wbl2990010-10-cjx8/": {
     "hash": "e2a923ef4d05cf3fce0c",
@@ -4319,10 +4319,6 @@
     "hash": "a4965759b20d17a36c74",
     "date": "2026-12-26"
   },
-  "/p/axe-bat-271-pro-hard-maple-baseball-bat-ieb5/": {
-    "hash": "0808ec96bde0b2ad97e1",
-    "date": "2026-12-26"
-  },
   "/p/rawlings-11-5-youth-sure-catch-scsb115m-fastpitch-glove-mf6o/": {
     "hash": "862c7021307ccca65e3a",
     "date": "2026-12-13"
@@ -5360,7 +5356,7 @@
     "date": "2026-12-13"
   },
   "/p/kr3-birch-crossover-c271-1w79/": {
-    "hash": "f78339e60c064a265365",
+    "hash": "90847c2693c7b202fede",
     "date": "2026-12-31"
   },
   "/p/mizuno-gxs50pf5lp-mvp-prime-fastpitch-catcher-s-mitt-2027-right-hand-throw-azh7/": {
@@ -5610,10 +5606,6 @@
   "/p/2023-easton-encore-hybrid-bbcor-baseball-bat-bb23en-3-j6ip/": {
     "hash": "a34726f1cfafa22aee38",
     "date": "2026-12-13"
-  },
-  "/p/marucci-oxbow-m-type-235c1-33-5-baseball-catcher-s-mitt-tyhd/": {
-    "hash": "875a6461401d8ad68cfd",
-    "date": "2026-12-21"
   },
   "/p/mizuno-prime-gxf50fpw2-13-first-base-mitt-xqbv/": {
     "hash": "88f6cfd432892d95f3d0",
@@ -8448,27 +8440,27 @@
     "date": "2026-12-18"
   },
   "/deals/": {
-    "hash": "66904855cefbe61b0f3a",
-    "date": "2026-12-30"
+    "hash": "5efb0d2d3cb99b93f1cb",
+    "date": "2026-12-31"
   },
   "/guides/": {
     "hash": "f1fe0172463b36636362",
     "date": "2026-12-31"
   },
   "/guides/bbcor-vs-usssa-vs-usa-baseball-bat-rules-guide/": {
-    "hash": "86733698c671f3bc5e07",
+    "hash": "eadfa42cab5bc591ae00",
     "date": "2026-12-31"
   },
   "/guides/baseball-and-fastpitch-bat-length-drop-sizing-guide/": {
-    "hash": "6d61a4d4d1df0715ea07",
+    "hash": "fd6bf1aaaaf34c7f3ec8",
     "date": "2026-12-31"
   },
   "/guides/baseball-and-softball-fielding-glove-size-web-guide/": {
-    "hash": "41fefee8286d97fcfed0",
+    "hash": "b8f02318ad9b53378106",
     "date": "2026-12-31"
   },
   "/stores/": {
-    "hash": "defe15adc9a3e270df4b",
+    "hash": "65c01a7da0b712fa7dc0",
     "date": "2026-12-31"
   },
   "/about/": {

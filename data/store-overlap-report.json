@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T04:51:15.174Z",
-  "totalComparedModels": 1968,
+  "generatedAt": "2026-12-31T12:44:04.940Z",
+  "totalComparedModels": 1966,
   "stores": [
     {
       "storeId": "sourceforsports-ca",
@@ -15,7 +15,7 @@
       "inStockGear": 784,
       "participatesInComparisons": 397,
       "uniqueComparisonsEnabled": 113,
-      "bestPriceCount": 217
+      "bestPriceCount": 216
     },
     {
       "storeId": "headbangersports",
@@ -103,9 +103,9 @@
       "merchantGroup": "sportsexcellence-group",
       "totalGear": 1593,
       "inStockGear": 776,
-      "participatesInComparisons": 297,
-      "uniqueComparisonsEnabled": 99,
-      "bestPriceCount": 107
+      "participatesInComparisons": 296,
+      "uniqueComparisonsEnabled": 98,
+      "bestPriceCount": 108
     },
     {
       "storeId": "directsports",
@@ -116,10 +116,10 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "directsports",
-      "totalGear": 794,
-      "inStockGear": 775,
-      "participatesInComparisons": 382,
-      "uniqueComparisonsEnabled": 100,
+      "totalGear": 793,
+      "inStockGear": 774,
+      "participatesInComparisons": 381,
+      "uniqueComparisonsEnabled": 99,
       "bestPriceCount": 101
     },
     {
@@ -191,11 +191,11 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "lesandlot",
-      "totalGear": 367,
-      "inStockGear": 367,
-      "participatesInComparisons": 139,
-      "uniqueComparisonsEnabled": 41,
-      "bestPriceCount": 61
+      "totalGear": 366,
+      "inStockGear": 366,
+      "participatesInComparisons": 138,
+      "uniqueComparisonsEnabled": 40,
+      "bestPriceCount": 60
     },
     {
       "storeId": "spcsports",
@@ -238,9 +238,9 @@
       "merchantGroup": "centretownsports",
       "totalGear": 1214,
       "inStockGear": 355,
-      "participatesInComparisons": 180,
-      "uniqueComparisonsEnabled": 51,
-      "bestPriceCount": 46
+      "participatesInComparisons": 179,
+      "uniqueComparisonsEnabled": 50,
+      "bestPriceCount": 45
     },
     {
       "storeId": "cyclonetaylor-ca",
