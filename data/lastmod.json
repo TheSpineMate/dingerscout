@@ -1,6 +1,6 @@
 {
   "/": {
-    "hash": "f7c9f5e3a2bb6187a30b",
+    "hash": "3adb1274c0bea3cb0bcb",
     "date": "2027-01-01"
   },
   "/bbcor-bats/": {
@@ -12,7 +12,7 @@
     "date": "2027-01-01"
   },
   "/usa-bats/": {
-    "hash": "782f94bc4d4c01534711",
+    "hash": "9ef270dbb0cf18718064",
     "date": "2027-01-01"
   },
   "/fastpitch-bats/": {
@@ -20,7 +20,7 @@
     "date": "2027-01-01"
   },
   "/fielding-gloves/": {
-    "hash": "7b2cfacdf5dbc3a59c06",
+    "hash": "08cd72d421a921d19e47",
     "date": "2027-01-01"
   },
   "/bbcor-bats/31-inch/": {
@@ -88,7 +88,7 @@
     "date": "2027-01-01"
   },
   "/usa-bats/wood-bats/": {
-    "hash": "7c530ab4d1e124d1bfff",
+    "hash": "1cd17f7da73d74b573b7",
     "date": "2027-01-01"
   },
   "/usa-bats/usa-youth-bats/": {
@@ -116,12 +116,12 @@
     "date": "2026-12-31"
   },
   "/usa-bats/32-inch/": {
-    "hash": "665b90f27d9019bdf9f2",
+    "hash": "126243115853ca64c4cb",
     "date": "2027-01-01"
   },
   "/usa-bats/33-inch/": {
-    "hash": "e513b01dc388d0329e05",
-    "date": "2026-12-31"
+    "hash": "e9b9a69892e718b5b7f5",
+    "date": "2027-01-01"
   },
   "/usa-bats/34-inch/": {
     "hash": "3667c3ee1405b8782260",
@@ -392,11 +392,11 @@
     "date": "2026-12-29"
   },
   "/brands/": {
-    "hash": "fc129ee5554690df0b68",
+    "hash": "ecd53cfa15db16aed2ee",
     "date": "2027-01-01"
   },
   "/brands/rawlings/": {
-    "hash": "3294de0e44a490abd488",
+    "hash": "562bad2ab03d09026ac0",
     "date": "2027-01-01"
   },
   "/brands/wilson/": {
@@ -432,7 +432,7 @@
     "date": "2026-12-30"
   },
   "/brands/kr3/": {
-    "hash": "f86e4534434f9ec49c4f",
+    "hash": "0e3ad9e7004721111562",
     "date": "2027-01-01"
   },
   "/brands/warstic/": {
@@ -1648,8 +1648,8 @@
     "date": "2026-12-31"
   },
   "/p/2027-demarini-zenith-fastpitch-softball-bat-hrme/": {
-    "hash": "0e3139c3a6434ee81b67",
-    "date": "2026-12-31"
+    "hash": "f2982fbcb57bd4251ae4",
+    "date": "2027-01-01"
   },
   "/p/2025-louisville-slugger-meta-bbcor-adult-baseball-bat-3-1tv4/": {
     "hash": "00ab243c86e384c9257f",
@@ -8468,19 +8468,19 @@
     "date": "2026-12-31"
   },
   "/guides/": {
-    "hash": "5e6f768a4c9229e31be7",
+    "hash": "151229e57a6d41261a5a",
     "date": "2027-01-01"
   },
   "/guides/bbcor-vs-usssa-vs-usa-baseball-bat-rules-guide/": {
-    "hash": "2590f247f47bcddee8cd",
+    "hash": "d6d4ac6c42367093450b",
     "date": "2027-01-01"
   },
   "/guides/baseball-and-fastpitch-bat-length-drop-sizing-guide/": {
-    "hash": "091e4bf056b463a27202",
+    "hash": "0fc98be743ae8a3421ae",
     "date": "2027-01-01"
   },
   "/guides/baseball-and-softball-fielding-glove-size-web-guide/": {
-    "hash": "a59fcab55a2f2315277d",
+    "hash": "8f33fc758ac51f51cd64",
     "date": "2027-01-01"
   },
   "/stores/": {
