@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T22:12:31.260Z",
-  "totalComparedModels": 1974,
+  "generatedAt": "2027-01-01T04:51:05.338Z",
+  "totalComparedModels": 1973,
   "stores": [
     {
       "storeId": "sourceforsports-ca",
@@ -88,8 +88,8 @@
       "merchantGroup": "cheapbats",
       "totalGear": 1760,
       "inStockGear": 1142,
-      "participatesInComparisons": 341,
-      "uniqueComparisonsEnabled": 124,
+      "participatesInComparisons": 340,
+      "uniqueComparisonsEnabled": 123,
       "bestPriceCount": 110
     },
     {
@@ -117,10 +117,10 @@
       "type": "retailer",
       "merchantGroup": "directsports",
       "totalGear": 796,
-      "inStockGear": 777,
-      "participatesInComparisons": 384,
-      "uniqueComparisonsEnabled": 102,
-      "bestPriceCount": 99
+      "inStockGear": 776,
+      "participatesInComparisons": 383,
+      "uniqueComparisonsEnabled": 101,
+      "bestPriceCount": 98
     },
     {
       "storeId": "unitedsport-ca",
@@ -150,7 +150,7 @@
       "inStockGear": 453,
       "participatesInComparisons": 216,
       "uniqueComparisonsEnabled": 54,
-      "bestPriceCount": 85
+      "bestPriceCount": 84
     },
     {
       "storeId": "diamondsportgear",
@@ -180,7 +180,7 @@
       "inStockGear": 511,
       "participatesInComparisons": 272,
       "uniqueComparisonsEnabled": 72,
-      "bestPriceCount": 72
+      "bestPriceCount": 73
     },
     {
       "storeId": "lesandlot",
@@ -207,10 +207,10 @@
       "type": "retailer",
       "merchantGroup": "spcsports",
       "totalGear": 1548,
-      "inStockGear": 817,
-      "participatesInComparisons": 236,
+      "inStockGear": 816,
+      "participatesInComparisons": 235,
       "uniqueComparisonsEnabled": 59,
-      "bestPriceCount": 52
+      "bestPriceCount": 51
     },
     {
       "storeId": "baseballexpress",
@@ -326,9 +326,9 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "hitafterhit",
-      "totalGear": 1170,
-      "inStockGear": 1015,
-      "participatesInComparisons": 348,
+      "totalGear": 1171,
+      "inStockGear": 1016,
+      "participatesInComparisons": 349,
       "uniqueComparisonsEnabled": 105,
       "bestPriceCount": 25
     },
@@ -372,10 +372,10 @@
       "type": "brand",
       "merchantGroup": "amer-sports-official",
       "totalGear": 235,
-      "inStockGear": 127,
-      "participatesInComparisons": 81,
+      "inStockGear": 128,
+      "participatesInComparisons": 82,
       "uniqueComparisonsEnabled": 21,
-      "bestPriceCount": 17
+      "bestPriceCount": 18
     },
     {
       "storeId": "wilson",
