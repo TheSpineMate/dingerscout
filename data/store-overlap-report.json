@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T04:51:05.338Z",
-  "totalComparedModels": 1973,
+  "generatedAt": "2027-01-01T13:12:16.780Z",
+  "totalComparedModels": 1974,
   "stores": [
     {
       "storeId": "sourceforsports-ca",
@@ -15,7 +15,7 @@
       "inStockGear": 784,
       "participatesInComparisons": 397,
       "uniqueComparisonsEnabled": 113,
-      "bestPriceCount": 212
+      "bestPriceCount": 213
     },
     {
       "storeId": "headbangersports",
@@ -45,7 +45,7 @@
       "inStockGear": 713,
       "participatesInComparisons": 333,
       "uniqueComparisonsEnabled": 108,
-      "bestPriceCount": 136
+      "bestPriceCount": 137
     },
     {
       "storeId": "smashitsports",
@@ -123,21 +123,6 @@
       "bestPriceCount": 98
     },
     {
-      "storeId": "unitedsport-ca",
-      "storeName": "United Sport & Cycle",
-      "domain": "unitedsport.ca",
-      "country": "CA",
-      "zone": "ca",
-      "currency": "CAD",
-      "type": "retailer",
-      "merchantGroup": "unitedsport-ca",
-      "totalGear": 434,
-      "inStockGear": 431,
-      "participatesInComparisons": 172,
-      "uniqueComparisonsEnabled": 86,
-      "bestPriceCount": 90
-    },
-    {
       "storeId": "mvpathleticsupplies",
       "storeName": "MVP Athletic Supplies",
       "domain": "mvpathleticsupplies.com",
@@ -150,7 +135,22 @@
       "inStockGear": 453,
       "participatesInComparisons": 216,
       "uniqueComparisonsEnabled": 54,
-      "bestPriceCount": 84
+      "bestPriceCount": 88
+    },
+    {
+      "storeId": "unitedsport-ca",
+      "storeName": "United Sport & Cycle",
+      "domain": "unitedsport.ca",
+      "country": "CA",
+      "zone": "ca",
+      "currency": "CAD",
+      "type": "retailer",
+      "merchantGroup": "unitedsport-ca",
+      "totalGear": 437,
+      "inStockGear": 434,
+      "participatesInComparisons": 173,
+      "uniqueComparisonsEnabled": 87,
+      "bestPriceCount": 86
     },
     {
       "storeId": "diamondsportgear",
@@ -178,8 +178,8 @@
       "merchantGroup": "baseballbargains",
       "totalGear": 715,
       "inStockGear": 511,
-      "participatesInComparisons": 272,
-      "uniqueComparisonsEnabled": 72,
+      "participatesInComparisons": 273,
+      "uniqueComparisonsEnabled": 73,
       "bestPriceCount": 73
     },
     {
@@ -372,10 +372,10 @@
       "type": "brand",
       "merchantGroup": "amer-sports-official",
       "totalGear": 235,
-      "inStockGear": 128,
-      "participatesInComparisons": 82,
+      "inStockGear": 127,
+      "participatesInComparisons": 81,
       "uniqueComparisonsEnabled": 21,
-      "bestPriceCount": 18
+      "bestPriceCount": 17
     },
     {
       "storeId": "wilson",
