@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T04:51:10.195Z",
+  "generatedAt": "2027-01-02T11:46:46.247Z",
   "totalComparedModels": 1971,
   "stores": [
     {
@@ -71,7 +71,7 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "homerunsports",
-      "totalGear": 740,
+      "totalGear": 742,
       "inStockGear": 442,
       "participatesInComparisons": 172,
       "uniqueComparisonsEnabled": 47,
