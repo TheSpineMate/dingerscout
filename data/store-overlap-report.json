@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T22:29:25.918Z",
-  "totalComparedModels": 1972,
+  "generatedAt": "2027-01-02T04:51:10.195Z",
+  "totalComparedModels": 1971,
   "stores": [
     {
       "storeId": "sourceforsports-ca",
@@ -28,9 +28,9 @@
       "merchantGroup": "headbangersports",
       "totalGear": 770,
       "inStockGear": 731,
-      "participatesInComparisons": 393,
-      "uniqueComparisonsEnabled": 108,
-      "bestPriceCount": 153
+      "participatesInComparisons": 392,
+      "uniqueComparisonsEnabled": 107,
+      "bestPriceCount": 152
     },
     {
       "storeId": "bullpensports-ca",
@@ -57,9 +57,9 @@
       "type": "retailer",
       "merchantGroup": "smashit-anarchy-group",
       "totalGear": 1920,
-      "inStockGear": 785,
-      "participatesInComparisons": 334,
-      "uniqueComparisonsEnabled": 125,
+      "inStockGear": 784,
+      "participatesInComparisons": 333,
+      "uniqueComparisonsEnabled": 124,
       "bestPriceCount": 134
     },
     {
@@ -88,7 +88,7 @@
       "merchantGroup": "cheapbats",
       "totalGear": 1760,
       "inStockGear": 1141,
-      "participatesInComparisons": 340,
+      "participatesInComparisons": 341,
       "uniqueComparisonsEnabled": 123,
       "bestPriceCount": 110
     },
@@ -117,7 +117,7 @@
       "type": "retailer",
       "merchantGroup": "directsports",
       "totalGear": 794,
-      "inStockGear": 775,
+      "inStockGear": 773,
       "participatesInComparisons": 383,
       "uniqueComparisonsEnabled": 101,
       "bestPriceCount": 98
@@ -254,7 +254,7 @@
       "totalGear": 290,
       "inStockGear": 154,
       "participatesInComparisons": 95,
-      "uniqueComparisonsEnabled": 32,
+      "uniqueComparisonsEnabled": 31,
       "bestPriceCount": 36
     },
     {
@@ -449,7 +449,7 @@
       "totalGear": 267,
       "inStockGear": 116,
       "participatesInComparisons": 66,
-      "uniqueComparisonsEnabled": 27,
+      "uniqueComparisonsEnabled": 26,
       "bestPriceCount": 11
     },
     {
@@ -462,7 +462,7 @@
       "type": "retailer",
       "merchantGroup": "base2base-au",
       "totalGear": 117,
-      "inStockGear": 117,
+      "inStockGear": 116,
       "participatesInComparisons": 37,
       "uniqueComparisonsEnabled": 18,
       "bestPriceCount": 10
